@@ -1,7 +1,7 @@
 {
   "total": 61641,
   "average_score": 82.8,
-  "high_confidence_pct": 83.5,
+  "high_confidence_pct": 83.4,
   "quality_passed": true,
   "entries": {
     "AD-02": {
@@ -30434,8 +30434,7 @@
       "flags": [
         "multiple_mx",
         "independent_mx_with_cloud_spf",
-        "provider_classified",
-        "smtp_suggests:microsoft"
+        "provider_classified"
       ]
     },
     "AT-30401": {
@@ -36355,8 +36354,7 @@
       "flags": [
         "multiple_mx",
         "independent_mx_with_cloud_spf",
-        "provider_classified",
-        "smtp_suggests:microsoft"
+        "provider_classified"
       ]
     },
     "AT-32221": {
@@ -48683,7 +48681,7 @@
     },
     "AT-70522": {
       "name": "Reith im Alpbachtal",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "reithimalpbachtal.at",
       "confidence": 90,
       "flags": [
@@ -78773,8 +78771,7 @@
         "multiple_mx",
         "spf_strict",
         "mx_spf_match",
-        "provider_classified",
-        "smtp_suggests:microsoft"
+        "provider_classified"
       ]
     },
     "BO-129": {
@@ -157138,13 +157135,14 @@
     },
     "CA-1699": {
       "name": "Lorne",
-      "provider": "unknown",
-      "domain": "rmoflorne.ca",
-      "confidence": 15,
+      "provider": "microsoft",
+      "domain": "lornemb.ca",
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "CA-170": {
@@ -197652,7 +197650,7 @@
     },
     "CL-027": {
       "name": "Camarones",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "camarones.cl",
       "confidence": 90,
       "flags": [
@@ -373538,7 +373536,7 @@
     },
     "EC-069": {
       "name": "General Antonio Elizalde Canton",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "municipiobucay.gob.ec",
       "confidence": 88,
       "flags": [
@@ -374092,9 +374090,9 @@
       "name": "Nangaritza Canton",
       "provider": "independent",
       "domain": "nangaritza.gob.ec",
-      "confidence": 90,
+      "confidence": 88,
       "flags": [
-        "spf_strict",
+        "spf_softfail",
         "mx_spf_match",
         "provider_classified"
       ]
@@ -374243,7 +374241,7 @@
     },
     "EC-132": {
       "name": "Palora Canton",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "palora.gob.ec",
       "confidence": 90,
       "flags": [
@@ -389127,13 +389125,14 @@
     },
     "ES-1904": {
       "name": "Castrillo de la Reina",
-      "provider": "unknown",
-      "domain": "castrillodelareina.burgos.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "diputaciondeburgos.net",
+      "confidence": 93,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-1905": {
@@ -402638,13 +402637,14 @@
     },
     "ES-2969": {
       "name": "Fuentelcésped",
-      "provider": "unknown",
-      "domain": "fuentelcesped.burgos.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "diputaciondeburgos.net",
+      "confidence": 93,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-297": {
@@ -442059,7 +442059,8 @@
         "multiple_mx",
         "spf_strict",
         "mx_spf_match",
-        "provider_classified"
+        "provider_classified",
+        "smtp_suggests:microsoft"
       ]
     },
     "ES-608": {
@@ -442741,13 +442742,13 @@
     },
     "ES-6134": {
       "name": "San Juan de la Nava",
-      "provider": "unknown",
-      "domain": "sanjuandelanava.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-6135": {
@@ -445617,13 +445618,14 @@
     },
     "ES-6361": {
       "name": "Santa Cecilia",
-      "provider": "unknown",
-      "domain": "santacecilia.burgos.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "diputaciondeburgos.net",
+      "confidence": 93,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-6362": {
@@ -453764,13 +453766,14 @@
     },
     "ES-7001": {
       "name": "Torrelavega",
-      "provider": "unknown",
-      "domain": "torrelavega.es",
-      "confidence": 15,
+      "provider": "microsoft",
+      "domain": "aytotorrelavega.es",
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "ES-7002": {
@@ -461625,13 +461628,13 @@
     },
     "ES-7619": {
       "name": "Villacarriedo",
-      "provider": "unknown",
-      "domain": "aytovillacarriedo.org",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "ayuntamientodevillacarriedo.es",
+      "confidence": 88,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-762": {
@@ -464449,13 +464452,13 @@
     },
     "ES-7842": {
       "name": "Villar de Corneja",
-      "provider": "unknown",
-      "domain": "villardecorneja.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-7843": {
@@ -467826,13 +467829,13 @@
     },
     "ES-8108": {
       "name": "Zapardiel de la Cañada",
-      "provider": "unknown",
-      "domain": "zapardieldelacanada.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-8109": {
@@ -471357,13 +471360,12 @@
     },
     "ES-956": {
       "name": "Barromán",
-      "provider": "unknown",
-      "domain": "barroman.es",
-      "confidence": 15,
+      "provider": "independent",
+      "domain": "yahoo.es",
+      "confidence": 85,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-957": {
@@ -482782,8 +482784,7 @@
         "multiple_mx",
         "spf_softfail",
         "mx_spf_match",
-        "provider_classified",
-        "provider_via_gateway_spf"
+        "provider_classified"
       ]
     },
     "GB-E07000034": {
@@ -482807,8 +482808,7 @@
         "multiple_mx",
         "spf_softfail",
         "mx_spf_match",
-        "provider_classified",
-        "provider_via_gateway_spf"
+        "provider_classified"
       ]
     },
     "GB-E07000036": {
@@ -492713,13 +492713,14 @@
     },
     "GR-058": {
       "name": "Chalkideon",
-      "provider": "unknown",
-      "domain": "dimoschalkideon.gr",
-      "confidence": 15,
+      "provider": "microsoft",
+      "domain": "culture.gr",
+      "confidence": 93,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "GR-059": {
@@ -493298,14 +493299,13 @@
     },
     "GR-109": {
       "name": "Hersonissos",
-      "provider": "local-isp",
-      "domain": "hersonisos.gr",
-      "confidence": 95,
+      "provider": "unknown",
+      "domain": "hersonissos.gr",
+      "confidence": 15,
       "flags": [
-        "multiple_mx",
-        "spf_strict",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "GR-110": {
@@ -501219,14 +501219,13 @@
     },
     "HN-073": {
       "name": "Goascorán",
-      "provider": "microsoft",
+      "provider": "unknown",
       "domain": "migoascoran.com",
-      "confidence": 93,
+      "confidence": 15,
       "flags": [
-        "spf_softfail",
-        "mx_spf_match",
-        "provider_classified",
-        "autodiscover_confirms"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "HN-074": {
@@ -505036,8 +505035,7 @@
       "flags": [
         "spf_softfail",
         "mx_spf_match",
-        "provider_classified",
-        "smtp_suggests:microsoft"
+        "provider_classified"
       ]
     },
     "HR-101": {
@@ -511206,7 +511204,7 @@
     },
     "HU-047": {
       "name": "Gárdony District",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "gardony.hu",
       "confidence": 85,
       "flags": [
@@ -527141,14 +527139,13 @@
     },
     "KR-006": {
       "name": "Boryeong",
-      "provider": "independent",
-      "domain": "hanmail.net",
-      "confidence": 93,
+      "provider": "unknown",
+      "domain": "brcn.go.kr",
+      "confidence": 15,
       "flags": [
-        "multiple_mx",
-        "spf_softfail",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "KR-007": {
@@ -529182,12 +529179,12 @@
     },
     "KR-194": {
       "name": "Yuseong District",
-      "provider": "google",
+      "provider": "independent",
       "domain": "yuseong.go.kr",
-      "confidence": 73,
+      "confidence": 88,
       "flags": [
-        "multiple_mx",
         "spf_softfail",
+        "mx_spf_match",
         "provider_classified"
       ]
     },
@@ -532483,7 +532480,7 @@
     },
     "LT-33": {
       "name": "Panevėžio rajono savivaldybė",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "panrs.lt",
       "confidence": 90,
       "flags": [
@@ -550937,7 +550934,7 @@
     },
     "ME-001": {
       "name": "Andrijevica Municipality",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "andrijevica.me",
       "confidence": 50,
       "flags": [
@@ -551025,7 +551022,7 @@
     },
     "ME-009": {
       "name": "Kolašin Municipality",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "t-com.me",
       "confidence": 90,
       "flags": [
@@ -557361,13 +557358,13 @@
     },
     "MX-1012": {
       "name": "Miacatlán Municipality",
-      "provider": "independent",
+      "provider": "unknown",
       "domain": "miacatlan.gob.mx",
-      "confidence": 90,
+      "confidence": 15,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "MX-1013": {
@@ -581639,13 +581636,13 @@
     },
     "MX-734": {
       "name": "Huixtán Municipality",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "huixtan.gob.mx",
-      "confidence": 15,
+      "confidence": 55,
       "flags": [
-        "no_mx",
+        "multiple_mx",
         "no_spf",
-        "provider_unknown"
+        "provider_classified"
       ]
     },
     "MX-735": {
@@ -588274,14 +588271,14 @@
     },
     "MZ-141": {
       "name": "Nhamatanda District",
-      "provider": "unknown",
-      "domain": "",
-      "confidence": 0,
+      "provider": "independent",
+      "domain": "nhamatanda.gov.mz",
+      "confidence": 93,
       "flags": [
-        "no_domain",
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "MZ-142": {
@@ -600362,13 +600359,13 @@
     },
     "NI-141": {
       "name": "Tola",
-      "provider": "local-isp",
+      "provider": "unknown",
       "domain": "alcaldiadetola.gob.ni",
-      "confidence": 88,
+      "confidence": 15,
       "flags": [
-        "spf_softfail",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "NI-142": {
@@ -613988,14 +613985,13 @@
     },
     "PE-1018": {
       "name": "Muqui District",
-      "provider": "unknown",
-      "domain": "",
-      "confidence": 0,
+      "provider": "local-isp",
+      "domain": "muqui.pe",
+      "confidence": 88,
       "flags": [
-        "no_domain",
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "PE-1019": {
@@ -637266,24 +637262,24 @@
     },
     "PH-1013": {
       "name": "Pilar",
-      "provider": "google",
-      "domain": "gmail.com",
-      "confidence": 90,
+      "provider": "unknown",
+      "domain": "pilar-capiz.gov.ph",
+      "confidence": 15,
       "flags": [
-        "multiple_mx",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "PH-1014": {
       "name": "Pili",
-      "provider": "google",
-      "domain": "gmail.com",
-      "confidence": 90,
+      "provider": "unknown",
+      "domain": "pili.gov.ph",
+      "confidence": 15,
       "flags": [
-        "multiple_mx",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "PH-1015": {
@@ -640859,13 +640855,13 @@
     },
     "PH-1297": {
       "name": "Simunul",
-      "provider": "google",
-      "domain": "gmail.com",
-      "confidence": 90,
+      "provider": "unknown",
+      "domain": "simunul.gov.ph",
+      "confidence": 15,
       "flags": [
-        "multiple_mx",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "PH-1298": {
@@ -640936,13 +640932,13 @@
     },
     "PH-1303": {
       "name": "Sipalay",
-      "provider": "google",
-      "domain": "gmail.com",
-      "confidence": 90,
+      "provider": "unknown",
+      "domain": "sipalaycity.gov.ph",
+      "confidence": 15,
       "flags": [
-        "multiple_mx",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "PH-1304": {
@@ -641601,13 +641597,13 @@
     },
     "PH-1356": {
       "name": "Tago",
-      "provider": "google",
-      "domain": "gmail.com",
-      "confidence": 90,
+      "provider": "unknown",
+      "domain": "tago.gov.ph",
+      "confidence": 15,
       "flags": [
-        "multiple_mx",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "PH-1357": {
@@ -641646,24 +641642,24 @@
     },
     "PH-136": {
       "name": "Bangued",
-      "provider": "local-isp",
-      "domain": "email.com",
-      "confidence": 90,
+      "provider": "unknown",
+      "domain": "bangued.gov.ph",
+      "confidence": 15,
       "flags": [
-        "multiple_mx",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "PH-1360": {
       "name": "Tagudin",
-      "provider": "google",
-      "domain": "gmail.com",
-      "confidence": 90,
+      "provider": "unknown",
+      "domain": "tagudin.gov.ph",
+      "confidence": 15,
       "flags": [
-        "multiple_mx",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "PH-1361": {
@@ -643836,13 +643832,13 @@
     },
     "PH-202": {
       "name": "Bogo",
-      "provider": "unknown",
-      "domain": "cityofbogocebu.gov.ph",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "PH-203": {
@@ -643960,13 +643956,13 @@
     },
     "PH-213": {
       "name": "Bontoc",
-      "provider": "google",
-      "domain": "gmail.com",
-      "confidence": 90,
+      "provider": "unknown",
+      "domain": "lgubontoc.gov.ph",
+      "confidence": 15,
       "flags": [
-        "multiple_mx",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "PH-214": {
@@ -644625,13 +644621,13 @@
     },
     "PH-272": {
       "name": "Cagwait",
-      "provider": "google",
-      "domain": "gmail.com",
-      "confidence": 90,
+      "provider": "unknown",
+      "domain": "cagwait.gov.ph",
+      "confidence": 15,
       "flags": [
-        "multiple_mx",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "PH-273": {
@@ -645346,13 +645342,13 @@
     },
     "PH-335": {
       "name": "Cateel",
-      "provider": "google",
-      "domain": "gmail.com",
-      "confidence": 90,
+      "provider": "unknown",
+      "domain": "cateel.gov.ph",
+      "confidence": 15,
       "flags": [
-        "multiple_mx",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "PH-336": {
@@ -645690,13 +645686,13 @@
     },
     "PH-365": {
       "name": "Cortes",
-      "provider": "google",
-      "domain": "gmail.com",
-      "confidence": 90,
+      "provider": "unknown",
+      "domain": "cortes.gov.ph",
+      "confidence": 15,
       "flags": [
-        "multiple_mx",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "PH-366": {
@@ -646739,13 +646735,13 @@
     },
     "PH-457": {
       "name": "Estancia",
-      "provider": "google",
-      "domain": "gmail.com",
-      "confidence": 90,
+      "provider": "unknown",
+      "domain": "estancia.gov.ph",
+      "confidence": 15,
       "flags": [
-        "multiple_mx",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "PH-458": {
@@ -647357,13 +647353,13 @@
     },
     "PH-511": {
       "name": "Hagonoy",
-      "provider": "google",
-      "domain": "gmail.com",
-      "confidence": 90,
+      "provider": "unknown",
+      "domain": "hagonoy.gov.ph",
+      "confidence": 15,
       "flags": [
-        "multiple_mx",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "PH-512": {
@@ -647855,13 +647851,14 @@
     },
     "PH-555": {
       "name": "Jamindan",
-      "provider": "unknown",
-      "domain": "jamindan.gov.ph",
-      "confidence": 15,
+      "provider": "independent",
+      "domain": "jamindan.ph",
+      "confidence": 93,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "PH-556": {
@@ -649125,13 +649122,13 @@
     },
     "PH-667": {
       "name": "Leon",
-      "provider": "google",
-      "domain": "gmail.com",
-      "confidence": 90,
+      "provider": "unknown",
+      "domain": "leon.gov.ph",
+      "confidence": 15,
       "flags": [
-        "multiple_mx",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "PH-668": {
@@ -649501,13 +649498,13 @@
     },
     "PH-700": {
       "name": "Lobo",
-      "provider": "google",
-      "domain": "gmail.com",
-      "confidence": 90,
+      "provider": "unknown",
+      "domain": "lobo.gov.ph",
+      "confidence": 15,
       "flags": [
-        "multiple_mx",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "PH-701": {
@@ -650396,13 +650393,13 @@
     },
     "PH-778": {
       "name": "Malapatan",
-      "provider": "google",
-      "domain": "gmail.com",
-      "confidence": 90,
+      "provider": "unknown",
+      "domain": "malapatan.gov.ph",
+      "confidence": 15,
       "flags": [
-        "multiple_mx",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "PH-779": {
@@ -652121,13 +652118,13 @@
     },
     "PH-930": {
       "name": "Padada",
-      "provider": "google",
-      "domain": "gmail.com",
-      "confidence": 90,
+      "provider": "unknown",
+      "domain": "padada.gov.ph",
+      "confidence": 15,
       "flags": [
-        "multiple_mx",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "PH-931": {
@@ -652757,13 +652754,13 @@
     },
     "PH-985": {
       "name": "Passi",
-      "provider": "google",
-      "domain": "gmail.com",
-      "confidence": 90,
+      "provider": "unknown",
+      "domain": "passicity.gov.ph",
+      "confidence": 15,
       "flags": [
-        "multiple_mx",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "PH-986": {
@@ -652861,13 +652858,13 @@
     },
     "PH-994": {
       "name": "Payao",
-      "provider": "google",
-      "domain": "gmail.com",
-      "confidence": 90,
+      "provider": "unknown",
+      "domain": "payaosibugay.gov.ph",
+      "confidence": 15,
       "flags": [
-        "multiple_mx",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "PH-995": {
@@ -653041,7 +653038,7 @@
     },
     "PL-0007": {
       "name": "Powiat Jaworski",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "powiat-jawor.org.pl",
       "confidence": 90,
       "flags": [
@@ -653789,7 +653786,7 @@
     },
     "PL-0074": {
       "name": "Powiat Łukowski",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "powiatlukowski.pl",
       "confidence": 90,
       "flags": [
@@ -655396,7 +655393,7 @@
     },
     "PL-0219": {
       "name": "Powiat Lęborski",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "powiat-lebork.com",
       "confidence": 90,
       "flags": [
@@ -655496,10 +655493,11 @@
     },
     "PL-0228": {
       "name": "Sopot",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "sopot.pl",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -661434,7 +661432,7 @@
     },
     "PY-021": {
       "name": "Caacupé",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "caacupe.gov.py",
       "confidence": 88,
       "flags": [
@@ -661445,13 +661443,14 @@
     },
     "PY-022": {
       "name": "Caaguazú District",
-      "provider": "independent",
-      "domain": "caaguazu.gov.py",
-      "confidence": 90,
+      "provider": "unknown",
+      "domain": "",
+      "confidence": 0,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "provider_classified"
+        "no_domain",
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "PY-023": {
@@ -664729,7 +664728,7 @@
     },
     "RO-29": {
       "name": "Mureș",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "prefecturams.ro",
       "confidence": 90,
       "flags": [
@@ -664824,7 +664823,7 @@
     },
     "RO-37": {
       "name": "Teleorman",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "prefecturateleorman.ro",
       "confidence": 90,
       "flags": [
@@ -666976,13 +666975,13 @@
     },
     "RU-013": {
       "name": "Chukotka Autonomous Okrug",
-      "provider": "unknown",
-      "domain": "чукотка.рф",
-      "confidence": 15,
+      "provider": "independent",
+      "domain": "chukotka-gov.ru",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "RU-014": {
@@ -676408,14 +676407,14 @@
     },
     "SE-0884": {
       "name": "Vimmerby",
-      "provider": "google",
+      "provider": "microsoft",
       "domain": "vimmerby.se",
-      "confidence": 55,
+      "confidence": 95,
       "flags": [
-        "multiple_mx",
         "spf_strict",
-        "mx_spf_mismatch",
-        "provider_classified"
+        "mx_spf_match",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "SE-0885": {
@@ -695744,7 +695743,7 @@
     },
     "TH-061": {
       "name": "Satun",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "satun.go.th",
       "confidence": 88,
       "flags": [
@@ -696545,13 +696544,14 @@
     },
     "TJ-053": {
       "name": "Vose' District",
-      "provider": "independent",
-      "domain": "vose.tj",
-      "confidence": 88,
+      "provider": "unknown",
+      "domain": "",
+      "confidence": 0,
       "flags": [
-        "spf_softfail",
-        "mx_spf_match",
-        "provider_classified"
+        "no_domain",
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "TJ-054": {
@@ -712293,12 +712293,13 @@
     },
     "VN-023": {
       "name": "Thanh Hóa",
-      "provider": "independent",
-      "domain": "thanhhoa.gov.vn",
-      "confidence": 85,
+      "provider": "unknown",
+      "domain": "en-us.thanhhoa.gov.vn",
+      "confidence": 15,
       "flags": [
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "VN-024": {
@@ -712320,8 +712321,7 @@
       "flags": [
         "spf_strict",
         "mx_spf_match",
-        "provider_classified",
-        "smtp_suggests:microsoft"
+        "provider_classified"
       ]
     },
     "VN-026": {
@@ -715569,12 +715569,11 @@
       "name": "uMfolozi Local Municipality",
       "provider": "microsoft",
       "domain": "umfolozi.gov.za",
-      "confidence": 95,
+      "confidence": 90,
       "flags": [
         "spf_strict",
         "mx_spf_match",
-        "provider_classified",
-        "autodiscover_confirms"
+        "provider_classified"
       ]
     },
     "ZA-198": {
