@@ -8914,9 +8914,9 @@
       "name": "Apóstoles",
       "provider": "independent",
       "domain": "apostoles.gov.ar",
-      "confidence": 88,
+      "confidence": 90,
       "flags": [
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_classified"
       ]
@@ -10228,12 +10228,14 @@
     "AR-1065": {
       "name": "Recreo",
       "provider": "independent",
-      "domain": "recreo.gob.ar",
-      "confidence": 90,
+      "domain": "recreo.ar",
+      "confidence": 93,
       "flags": [
-        "spf_strict",
+        "multiple_mx",
+        "spf_softfail",
         "mx_spf_match",
-        "provider_classified"
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "AR-1066": {
@@ -13657,7 +13659,7 @@
     },
     "AR-1330": {
       "name": "Ticino",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "ticino.gob.ar",
       "confidence": 88,
       "flags": [
@@ -13831,14 +13833,14 @@
     },
     "AR-1344": {
       "name": "Tortugas",
-      "provider": "local-isp",
-      "domain": "tortugas.gob.ar",
-      "confidence": 93,
+      "provider": "unknown",
+      "domain": "",
+      "confidence": 0,
       "flags": [
-        "multiple_mx",
-        "spf_softfail",
-        "mx_spf_match",
-        "provider_classified"
+        "no_domain",
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "AR-1345": {
@@ -14368,13 +14370,14 @@
     },
     "AR-1386": {
       "name": "Vera",
-      "provider": "google",
-      "domain": "vera.ar",
-      "confidence": 88,
+      "provider": "unknown",
+      "domain": "",
+      "confidence": 0,
       "flags": [
-        "spf_softfail",
-        "mx_spf_match",
-        "provider_classified"
+        "no_domain",
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "AR-1387": {
@@ -17386,10 +17389,10 @@
       "name": "Capilla del Monte",
       "provider": "independent",
       "domain": "capilladelmonte.gov.ar",
-      "confidence": 95,
+      "confidence": 93,
       "flags": [
         "multiple_mx",
-        "spf_strict",
+        "spf_softfail",
         "mx_spf_match",
         "provider_classified"
       ]
@@ -18427,11 +18430,11 @@
       "name": "Clorinda",
       "provider": "independent",
       "domain": "clorinda.gob.ar",
-      "confidence": 95,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
         "spf_strict",
-        "mx_spf_match",
+        "independent_mx_with_cloud_spf",
         "provider_classified"
       ]
     },
@@ -19930,11 +19933,11 @@
       "name": "El Colorado",
       "provider": "independent",
       "domain": "elcolorado.gob.ar",
-      "confidence": 95,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
         "spf_strict",
-        "mx_spf_match",
+        "independent_mx_with_cloud_spf",
         "provider_classified"
       ]
     },
@@ -20629,8 +20632,9 @@
       "name": "Federación",
       "provider": "independent",
       "domain": "federacion.gob.ar",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -21997,9 +22001,10 @@
       "name": "Guaraní",
       "provider": "independent",
       "domain": "guarani.ar",
-      "confidence": 50,
+      "confidence": 88,
       "flags": [
-        "no_spf",
+        "spf_softfail",
+        "mx_spf_match",
         "provider_classified"
       ]
     },
@@ -22160,11 +22165,11 @@
       "name": "Herradura",
       "provider": "independent",
       "domain": "herradura.gob.ar",
-      "confidence": 95,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
         "spf_strict",
-        "mx_spf_match",
+        "independent_mx_with_cloud_spf",
         "provider_classified"
       ]
     },
@@ -22409,11 +22414,11 @@
       "name": "Ibarreta",
       "provider": "independent",
       "domain": "ibarreta.gob.ar",
-      "confidence": 95,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
         "spf_strict",
-        "mx_spf_match",
+        "independent_mx_with_cloud_spf",
         "provider_classified"
       ]
     },
@@ -23272,9 +23277,10 @@
       "name": "La Cumbre",
       "provider": "google",
       "domain": "lacumbre.gob.ar",
-      "confidence": 68,
+      "confidence": 88,
       "flags": [
         "spf_softfail",
+        "mx_spf_match",
         "provider_classified"
       ]
     },
@@ -24156,11 +24162,11 @@
       "name": "Las Lomitas",
       "provider": "independent",
       "domain": "laslomitas.gob.ar",
-      "confidence": 95,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
         "spf_strict",
-        "mx_spf_match",
+        "independent_mx_with_cloud_spf",
         "provider_classified"
       ]
     },
@@ -27025,7 +27031,7 @@
     },
     "AR-993": {
       "name": "Piquillín",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "piquillin.gob.ar",
       "confidence": 88,
       "flags": [
@@ -27370,7 +27376,7 @@
     },
     "AT-10323": {
       "name": "Zagersdorf",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "zagersdorf.at",
       "confidence": 90,
       "flags": [
@@ -29050,7 +29056,7 @@
     },
     "AT-20320": {
       "name": "Gitschtal",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "gitschtal.at",
       "confidence": 50,
       "flags": [
@@ -29492,7 +29498,7 @@
     },
     "AT-20601": {
       "name": "Bad Kleinkirchheim",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "bad-kleinkirchheim.at",
       "confidence": 90,
       "flags": [
@@ -29930,7 +29936,7 @@
     },
     "AT-20711": {
       "name": "Finkenstein am Faaker See",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "finkenstein.at",
       "confidence": 50,
       "flags": [
@@ -30047,9 +30053,10 @@
     "AT-20727": {
       "name": "Wernberg",
       "provider": "independent",
-      "domain": "wernberg.gv.at",
-      "confidence": 85,
+      "domain": "wernberg.at",
+      "confidence": 90,
       "flags": [
+        "spf_strict",
         "mx_spf_match",
         "provider_classified"
       ]
@@ -30428,14 +30435,13 @@
     },
     "AT-30301": {
       "name": "Waidhofen an der Ybbs",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "waidhofen.at",
       "confidence": 80,
       "flags": [
         "multiple_mx",
         "independent_mx_with_cloud_spf",
-        "provider_classified",
-        "smtp_suggests:microsoft"
+        "provider_classified"
       ]
     },
     "AT-30401": {
@@ -30753,11 +30759,12 @@
       "name": "Sonntagberg",
       "provider": "microsoft",
       "domain": "sonntagberg.gv.at",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
         "spf_strict",
         "mx_spf_match",
-        "provider_classified"
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "AT-30534": {
@@ -31044,9 +31051,8 @@
       "name": "Oberwaltersdorf",
       "provider": "independent",
       "domain": "oberwaltersdorf.at",
-      "confidence": 95,
+      "confidence": 90,
       "flags": [
-        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -31357,11 +31363,10 @@
       "name": "Prellenkirchen",
       "provider": "microsoft",
       "domain": "prellenkirchen.at",
-      "confidence": 85,
+      "confidence": 90,
       "flags": [
         "multiple_mx",
-        "spf_strict",
-        "independent_mx_with_cloud_spf",
+        "mx_spf_match",
         "provider_classified",
         "provider_via_gateway_spf"
       ]
@@ -31977,7 +31982,7 @@
     },
     "AT-30849": {
       "name": "Raasdorf",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "raasdorf.at",
       "confidence": 90,
       "flags": [
@@ -32529,8 +32534,9 @@
       "name": "Retz",
       "provider": "local-isp",
       "domain": "retz.at",
-      "confidence": 85,
+      "confidence": 90,
       "flags": [
+        "spf_strict",
         "mx_spf_match",
         "provider_classified"
       ]
@@ -32599,9 +32605,9 @@
       "name": "Zellerndorf",
       "provider": "microsoft",
       "domain": "zellerndorf.gv.at",
-      "confidence": 93,
+      "confidence": 95,
       "flags": [
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_classified",
         "autodiscover_confirms"
@@ -32962,11 +32968,10 @@
       "name": "Korneuburg",
       "provider": "microsoft",
       "domain": "korneuburg.gv.at",
-      "confidence": 85,
+      "confidence": 90,
       "flags": [
         "multiple_mx",
-        "spf_strict",
-        "independent_mx_with_cloud_spf",
+        "mx_spf_match",
         "provider_classified",
         "provider_via_gateway_spf"
       ]
@@ -36349,14 +36354,13 @@
     },
     "AT-32220": {
       "name": "Waidhofen an der Thaya",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "waidhofen.at",
       "confidence": 80,
       "flags": [
         "multiple_mx",
         "independent_mx_with_cloud_spf",
-        "provider_classified",
-        "smtp_suggests:microsoft"
+        "provider_classified"
       ]
     },
     "AT-32221": {
@@ -37693,7 +37697,7 @@
     },
     "AT-40502": {
       "name": "Aschach an der Donau",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "aschach.at",
       "confidence": 90,
       "flags": [
@@ -40685,10 +40689,11 @@
     },
     "AT-41412": {
       "name": "Mayrhof",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "mayrhof.at",
-      "confidence": 88,
+      "confidence": 93,
       "flags": [
+        "multiple_mx",
         "spf_softfail",
         "mx_spf_match",
         "provider_classified"
@@ -41761,7 +41766,7 @@
     },
     "AT-41724": {
       "name": "Pilsbach",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "pilsbach.at",
       "confidence": 50,
       "flags": [
@@ -44498,7 +44503,7 @@
     },
     "AT-61013": {
       "name": "Großklein",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "grossklein.gv.at",
       "confidence": 88,
       "flags": [
@@ -45037,7 +45042,7 @@
     },
     "AT-61217": {
       "name": "Haus",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "haus.at",
       "confidence": 88,
       "flags": [
@@ -45945,7 +45950,7 @@
     },
     "AT-61764": {
       "name": "Pischelsdorf am Kulm",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "aon.at",
       "confidence": 90,
       "flags": [
@@ -48920,7 +48925,7 @@
     },
     "AT-70611": {
       "name": "Kaunertal",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "kaunertal.eu",
       "confidence": 90,
       "flags": [
@@ -50203,9 +50208,10 @@
       "name": "Pill",
       "provider": "independent",
       "domain": "pill.at",
-      "confidence": 50,
+      "confidence": 90,
       "flags": [
-        "no_spf",
+        "spf_strict",
+        "mx_spf_match",
         "provider_classified"
       ]
     },
@@ -51236,9 +51242,9 @@
       "name": "Wolfurt",
       "provider": "microsoft",
       "domain": "wolfurt.at",
-      "confidence": 93,
+      "confidence": 95,
       "flags": [
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_classified",
         "autodiscover_confirms"
@@ -57179,9 +57185,8 @@
       "name": "Shire of Hinchinbrook",
       "provider": "microsoft",
       "domain": "hinchinbrook.qld.gov.au",
-      "confidence": 100,
+      "confidence": 95,
       "flags": [
-        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified",
@@ -62713,13 +62718,13 @@
     },
     "BD-008": {
       "name": "Sylhet Division",
-      "provider": "independent",
-      "domain": "mopa.gov.bd",
-      "confidence": 88,
+      "provider": "unknown",
+      "domain": "sylhetdiv.gov.bd",
+      "confidence": 15,
       "flags": [
-        "spf_softfail",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "BE-11001": {
@@ -67560,10 +67565,8 @@
       "name": "Neupré",
       "provider": "microsoft",
       "domain": "neupre.be",
-      "confidence": 95,
+      "confidence": 70,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
         "provider_classified",
         "autodiscover_confirms"
       ]
@@ -75701,24 +75704,26 @@
     },
     "BI-114": {
       "name": "Muhuta",
-      "provider": "independent",
-      "domain": "muhuta.gov.bi",
-      "confidence": 88,
+      "provider": "unknown",
+      "domain": "",
+      "confidence": 0,
       "flags": [
-        "spf_softfail",
-        "mx_spf_match",
-        "provider_classified"
+        "no_domain",
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "BI-115": {
       "name": "Mukaza",
-      "provider": "independent",
-      "domain": "mukaza.gov.bi",
-      "confidence": 88,
+      "provider": "unknown",
+      "domain": "",
+      "confidence": 0,
       "flags": [
-        "spf_softfail",
-        "mx_spf_match",
-        "provider_classified"
+        "no_domain",
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "BI-116": {
@@ -75735,13 +75740,14 @@
     },
     "BI-117": {
       "name": "Mwaro",
-      "provider": "independent",
-      "domain": "mwaro.gov.bi",
-      "confidence": 88,
+      "provider": "unknown",
+      "domain": "",
+      "confidence": 0,
       "flags": [
-        "spf_softfail",
-        "mx_spf_match",
-        "provider_classified"
+        "no_domain",
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "BI-118": {
@@ -75770,13 +75776,14 @@
     },
     "BI-120": {
       "name": "Rwibaga",
-      "provider": "independent",
-      "domain": "rwibaga.gov.bi",
-      "confidence": 88,
+      "provider": "unknown",
+      "domain": "",
+      "confidence": 0,
       "flags": [
-        "spf_softfail",
-        "mx_spf_match",
-        "provider_classified"
+        "no_domain",
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "BI-121": {
@@ -78773,7 +78780,8 @@
         "multiple_mx",
         "spf_strict",
         "mx_spf_match",
-        "provider_classified"
+        "provider_classified",
+        "smtp_suggests:microsoft"
       ]
     },
     "BO-129": {
@@ -83068,8 +83076,9 @@
       "name": "Caraá",
       "provider": "google",
       "domain": "caraa.rs.gov.br",
-      "confidence": 88,
+      "confidence": 93,
       "flags": [
+        "multiple_mx",
         "spf_softfail",
         "mx_spf_match",
         "provider_classified"
@@ -83282,13 +83291,14 @@
     },
     "BR-1070": {
       "name": "Carira",
-      "provider": "independent",
-      "domain": "carira.com.br",
-      "confidence": 90,
+      "provider": "unknown",
+      "domain": "",
+      "confidence": 0,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "provider_classified"
+        "no_domain",
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "BR-1071": {
@@ -85879,13 +85889,14 @@
     },
     "BR-1278": {
       "name": "Comercinho",
-      "provider": "independent",
-      "domain": "comercinho.com.br",
-      "confidence": 90,
+      "provider": "unknown",
+      "domain": "",
+      "confidence": 0,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "provider_classified"
+        "no_domain",
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "BR-1279": {
@@ -86008,9 +86019,8 @@
       "name": "Conceição de Macabu",
       "provider": "independent",
       "domain": "conceicaodemacabu.rj.gov.br",
-      "confidence": 93,
+      "confidence": 88,
       "flags": [
-        "multiple_mx",
         "spf_softfail",
         "mx_spf_match",
         "provider_classified"
@@ -88358,11 +88368,11 @@
     },
     "BR-1474": {
       "name": "Custódia",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "custodia.pe.gov.br",
-      "confidence": 88,
+      "confidence": 90,
       "flags": [
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_classified"
       ]
@@ -88394,10 +88404,11 @@
       "name": "Cássia",
       "provider": "independent",
       "domain": "cassia.mg.gov.br",
-      "confidence": 88,
+      "confidence": 68,
       "flags": [
         "spf_softfail",
-        "mx_spf_match",
+        "independent_mx_with_cloud_spf",
+        "multi_provider_spf:google+microsoft",
         "provider_classified"
       ]
     },
@@ -88555,10 +88566,10 @@
       "name": "Além Paraíba",
       "provider": "independent",
       "domain": "alemparaiba.mg.gov.br",
-      "confidence": 95,
+      "confidence": 93,
       "flags": [
         "multiple_mx",
-        "spf_strict",
+        "spf_softfail",
         "mx_spf_match",
         "provider_classified"
       ]
@@ -89256,14 +89267,13 @@
     },
     "BR-1545": {
       "name": "Divisópolis",
-      "provider": "unknown",
-      "domain": "",
-      "confidence": 0,
+      "provider": "independent",
+      "domain": "divisopolis.com.br",
+      "confidence": 90,
       "flags": [
-        "no_domain",
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "BR-1546": {
@@ -90290,13 +90300,14 @@
     },
     "BR-1628": {
       "name": "Encruzilhada",
-      "provider": "independent",
-      "domain": "encruzilhada.com.br",
-      "confidence": 90,
+      "provider": "unknown",
+      "domain": "",
+      "confidence": 0,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "provider_classified"
+        "no_domain",
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "BR-1629": {
@@ -91195,10 +91206,10 @@
       "name": "Exu",
       "provider": "independent",
       "domain": "exu.pe.gov.br",
-      "confidence": 95,
+      "confidence": 93,
       "flags": [
         "multiple_mx",
-        "spf_strict",
+        "spf_softfail",
         "mx_spf_match",
         "provider_classified"
       ]
@@ -92932,9 +92943,10 @@
       "name": "Galiléia",
       "provider": "independent",
       "domain": "galileia.mg.gov.br",
-      "confidence": 88,
+      "confidence": 95,
       "flags": [
-        "spf_softfail",
+        "multiple_mx",
+        "spf_strict",
         "mx_spf_match",
         "provider_classified"
       ]
@@ -93047,9 +93059,8 @@
       "name": "Garibaldi",
       "provider": "independent",
       "domain": "garibaldi.rs.gov.br",
-      "confidence": 90,
+      "confidence": 85,
       "flags": [
-        "spf_strict",
         "mx_spf_match",
         "provider_classified"
       ]
@@ -94821,11 +94832,11 @@
     },
     "BR-199": {
       "name": "Angelim",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "angelim.pe.gov.br",
-      "confidence": 88,
+      "confidence": 90,
       "flags": [
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_classified"
       ]
@@ -94892,9 +94903,8 @@
       "name": "Guará",
       "provider": "independent",
       "domain": "guara.sp.gov.br",
-      "confidence": 95,
+      "confidence": 90,
       "flags": [
-        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -95059,7 +95069,7 @@
     },
     "BR-2009": {
       "name": "Gurinhatã",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "gurinhata.mg.gov.br",
       "confidence": 88,
       "flags": [
@@ -98053,13 +98063,14 @@
     },
     "BR-2247": {
       "name": "Itabaianinha",
-      "provider": "independent",
-      "domain": "itabaianinha.com.br",
-      "confidence": 90,
+      "provider": "unknown",
+      "domain": "",
+      "confidence": 0,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "provider_classified"
+        "no_domain",
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "BR-2248": {
@@ -99562,14 +99573,13 @@
     },
     "BR-2367": {
       "name": "Itarema",
-      "provider": "unknown",
-      "domain": "",
-      "confidence": 0,
+      "provider": "independent",
+      "domain": "itarema.com.br",
+      "confidence": 90,
       "flags": [
-        "no_domain",
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "BR-2368": {
@@ -100563,14 +100573,13 @@
     },
     "BR-2446": {
       "name": "Jacundá",
-      "provider": "unknown",
-      "domain": "",
-      "confidence": 0,
+      "provider": "independent",
+      "domain": "jacunda.com.br",
+      "confidence": 90,
       "flags": [
-        "no_domain",
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "BR-2447": {
@@ -102222,14 +102231,13 @@
     },
     "BR-2577": {
       "name": "João Pessoa",
-      "provider": "microsoft",
+      "provider": "independent",
       "domain": "joaopessoa.pb.gov.br",
       "confidence": 90,
       "flags": [
         "spf_strict",
         "mx_spf_match",
-        "provider_classified",
-        "provider_via_gateway_spf"
+        "provider_classified"
       ]
     },
     "BR-2578": {
@@ -103098,8 +103106,8 @@
     },
     "BR-2647": {
       "name": "Lagoa Grande",
-      "provider": "independent",
-      "domain": "lagoa-grande.com.br",
+      "provider": "local-isp",
+      "domain": "lagoagrande.pe.gov.br",
       "confidence": 90,
       "flags": [
         "spf_strict",
@@ -103625,11 +103633,11 @@
     },
     "BR-2689": {
       "name": "Lajedo",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "lajedo.pe.gov.br",
-      "confidence": 88,
+      "confidence": 90,
       "flags": [
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_classified"
       ]
@@ -105102,11 +105110,11 @@
     },
     "BR-2806": {
       "name": "Machados",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "machados.pe.gov.br",
-      "confidence": 88,
+      "confidence": 90,
       "flags": [
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_classified"
       ]
@@ -105136,13 +105144,14 @@
     },
     "BR-2809": {
       "name": "Macururé",
-      "provider": "independent",
-      "domain": "macurure.com.br",
-      "confidence": 90,
+      "provider": "unknown",
+      "domain": "",
+      "confidence": 0,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "provider_classified"
+        "no_domain",
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "BR-281": {
@@ -105613,13 +105622,14 @@
     },
     "BR-2847": {
       "name": "Mandaguaçu",
-      "provider": "independent",
-      "domain": "mandaguacu.com.br",
-      "confidence": 88,
+      "provider": "unknown",
+      "domain": "",
+      "confidence": 0,
       "flags": [
-        "spf_softfail",
-        "mx_spf_match",
-        "provider_classified"
+        "no_domain",
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "BR-2848": {
@@ -105838,7 +105848,7 @@
     },
     "BR-2865": {
       "name": "Maquiné",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "maquine.rs.gov.br",
       "confidence": 90,
       "flags": [
@@ -105988,13 +105998,14 @@
     },
     "BR-2877": {
       "name": "Maracás",
-      "provider": "independent",
-      "domain": "maracas.com.br",
-      "confidence": 90,
+      "provider": "unknown",
+      "domain": "",
+      "confidence": 0,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "provider_classified"
+        "no_domain",
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "BR-2878": {
@@ -106904,7 +106915,7 @@
     },
     "BR-2950": {
       "name": "Mata Roma",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "mataroma.ma.gov.br",
       "confidence": 88,
       "flags": [
@@ -107738,7 +107749,7 @@
     },
     "BR-3017": {
       "name": "Miguelópolis",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "miguelopolis.sp.gov.br",
       "confidence": 90,
       "flags": [
@@ -108232,9 +108243,9 @@
       "name": "Miraí",
       "provider": "independent",
       "domain": "mirai.mg.gov.br",
-      "confidence": 50,
+      "confidence": 85,
       "flags": [
-        "no_spf",
+        "mx_spf_match",
         "provider_classified"
       ]
     },
@@ -108450,14 +108461,13 @@
     },
     "BR-3073": {
       "name": "Moju",
-      "provider": "unknown",
-      "domain": "",
-      "confidence": 0,
+      "provider": "independent",
+      "domain": "moju.com.br",
+      "confidence": 90,
       "flags": [
-        "no_domain",
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "BR-3074": {
@@ -111768,13 +111778,13 @@
     },
     "BR-3337": {
       "name": "Nova Santa Rita",
-      "provider": "google",
+      "provider": "independent",
       "domain": "novasantarita.rs.gov.br",
-      "confidence": 93,
+      "confidence": 83,
       "flags": [
         "multiple_mx",
         "spf_softfail",
-        "mx_spf_match",
+        "independent_mx_with_cloud_spf",
         "provider_classified"
       ]
     },
@@ -114167,14 +114177,13 @@
     },
     "BR-3526": {
       "name": "Paracuru",
-      "provider": "unknown",
-      "domain": "",
-      "confidence": 0,
+      "provider": "independent",
+      "domain": "paracuru.com.br",
+      "confidence": 90,
       "flags": [
-        "no_domain",
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "BR-3527": {
@@ -114674,9 +114683,10 @@
       "name": "Paraú",
       "provider": "independent",
       "domain": "parau.rn.gov.br",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
         "multiple_mx",
+        "spf_strict",
         "mx_spf_match",
         "provider_classified"
       ]
@@ -114835,11 +114845,11 @@
     },
     "BR-3579": {
       "name": "Parnamirim",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "parnamirim.pe.gov.br",
-      "confidence": 88,
+      "confidence": 90,
       "flags": [
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_classified"
       ]
@@ -115777,7 +115787,7 @@
     },
     "BR-3653": {
       "name": "Pedra Lavrada",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "pedralavrada.pb.gov.br",
       "confidence": 88,
       "flags": [
@@ -116582,12 +116592,12 @@
     },
     "BR-3717": {
       "name": "Petrolina",
-      "provider": "zoho",
+      "provider": "independent",
       "domain": "petrolina.pe.gov.br",
-      "confidence": 73,
+      "confidence": 90,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "mx_spf_match",
         "provider_classified"
       ]
     },
@@ -117176,13 +117186,14 @@
     },
     "BR-3764": {
       "name": "Pinhalão",
-      "provider": "independent",
-      "domain": "pinhalao.com.br",
-      "confidence": 90,
+      "provider": "unknown",
+      "domain": "",
+      "confidence": 0,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "provider_classified"
+        "no_domain",
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "BR-3765": {
@@ -117775,9 +117786,8 @@
       "name": "Piraúba",
       "provider": "independent",
       "domain": "pirauba.mg.gov.br",
-      "confidence": 93,
+      "confidence": 88,
       "flags": [
-        "multiple_mx",
         "spf_softfail",
         "mx_spf_match",
         "provider_classified"
@@ -120141,14 +120151,13 @@
     },
     "BR-400": {
       "name": "Autazes",
-      "provider": "unknown",
-      "domain": "",
-      "confidence": 0,
+      "provider": "independent",
+      "domain": "autazes.com.br",
+      "confidence": 88,
       "flags": [
-        "no_domain",
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "BR-4000": {
@@ -120431,13 +120440,14 @@
     },
     "BR-4022": {
       "name": "Ramilândia",
-      "provider": "local-isp",
-      "domain": "ramilandia.com.br",
-      "confidence": 90,
+      "provider": "unknown",
+      "domain": "",
+      "confidence": 0,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "provider_classified"
+        "no_domain",
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "BR-4023": {
@@ -121491,12 +121501,11 @@
       "name": "Rincão",
       "provider": "independent",
       "domain": "rincao.sp.gov.br",
-      "confidence": 73,
+      "confidence": 95,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
-        "independent_mx_with_cloud_spf",
-        "multi_provider_spf:google+microsoft",
+        "spf_strict",
+        "mx_spf_match",
         "provider_classified"
       ]
     },
@@ -121758,9 +121767,8 @@
       "name": "Rio Grande",
       "provider": "independent",
       "domain": "riogrande.rs.gov.br",
-      "confidence": 95,
+      "confidence": 90,
       "flags": [
-        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -122780,13 +122788,14 @@
     },
     "BR-4207": {
       "name": "Roteiro",
-      "provider": "independent",
-      "domain": "roteiro.com.br",
-      "confidence": 90,
+      "provider": "unknown",
+      "domain": "",
+      "confidence": 0,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "provider_classified"
+        "no_domain",
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "BR-4208": {
@@ -123012,11 +123021,11 @@
     },
     "BR-4225": {
       "name": "Sairé",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "saire.pe.gov.br",
-      "confidence": 88,
+      "confidence": 90,
       "flags": [
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_classified"
       ]
@@ -123811,10 +123820,10 @@
       "name": "Santa Cruz",
       "provider": "independent",
       "domain": "santacruz.rn.gov.br",
-      "confidence": 95,
+      "confidence": 93,
       "flags": [
         "multiple_mx",
-        "spf_strict",
+        "spf_softfail",
         "mx_spf_match",
         "provider_classified"
       ]
@@ -124075,10 +124084,10 @@
       "name": "Balneário Camboriú",
       "provider": "independent",
       "domain": "bc.sc.gov.br",
-      "confidence": 90,
+      "confidence": 80,
       "flags": [
         "spf_strict",
-        "mx_spf_match",
+        "independent_mx_with_cloud_spf",
         "provider_classified"
       ]
     },
@@ -125783,14 +125792,13 @@
     },
     "BR-4445": {
       "name": "Santanópolis",
-      "provider": "unknown",
-      "domain": "",
-      "confidence": 0,
+      "provider": "independent",
+      "domain": "santanopolis.com.br",
+      "confidence": 90,
       "flags": [
-        "no_domain",
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "BR-4446": {
@@ -128060,14 +128068,13 @@
     },
     "BR-4626": {
       "name": "Silves",
-      "provider": "unknown",
-      "domain": "",
-      "confidence": 0,
+      "provider": "independent",
+      "domain": "silves.com.br",
+      "confidence": 88,
       "flags": [
-        "no_domain",
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "BR-4627": {
@@ -128717,11 +128724,11 @@
     },
     "BR-4679": {
       "name": "São Benedito do Sul",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "saobeneditodosul.pe.gov.br",
-      "confidence": 88,
+      "confidence": 90,
       "flags": [
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_classified"
       ]
@@ -129827,10 +129834,10 @@
       "name": "São Gonçalo do Amarante",
       "provider": "independent",
       "domain": "saogoncalo.rn.gov.br",
-      "confidence": 95,
+      "confidence": 93,
       "flags": [
         "multiple_mx",
-        "spf_strict",
+        "spf_softfail",
         "mx_spf_match",
         "provider_classified"
       ]
@@ -130093,11 +130100,11 @@
       "name": "São José da Bela Vista",
       "provider": "independent",
       "domain": "sjbelavista.sp.gov.br",
-      "confidence": 68,
+      "confidence": 95,
       "flags": [
-        "spf_softfail",
-        "independent_mx_with_cloud_spf",
-        "multi_provider_spf:google+microsoft",
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
         "provider_classified"
       ]
     },
@@ -131920,15 +131927,13 @@
     },
     "BR-4930": {
       "name": "São Miguel das Missões",
-      "provider": "independent",
+      "provider": "unknown",
       "domain": "saomiguel-rs.com.br",
-      "confidence": 93,
+      "confidence": 15,
       "flags": [
-        "multiple_mx",
-        "spf_softfail",
-        "mx_spf_match",
-        "provider_classified",
-        "provider_via_gateway_spf"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "BR-4931": {
@@ -132680,11 +132685,11 @@
     },
     "BR-499": {
       "name": "Barreiros",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "barreiros.pe.gov.br",
-      "confidence": 88,
+      "confidence": 90,
       "flags": [
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_classified"
       ]
@@ -133061,14 +133066,13 @@
     },
     "BR-502": {
       "name": "Barro",
-      "provider": "unknown",
-      "domain": "",
-      "confidence": 0,
+      "provider": "independent",
+      "domain": "barro.com.br",
+      "confidence": 90,
       "flags": [
-        "no_domain",
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "BR-5020": {
@@ -134759,9 +134763,10 @@
       "name": "Tijucas",
       "provider": "independent",
       "domain": "tijucas.sc.gov.br",
-      "confidence": 90,
+      "confidence": 93,
       "flags": [
-        "spf_strict",
+        "multiple_mx",
+        "spf_softfail",
         "mx_spf_match",
         "provider_classified"
       ]
@@ -134908,9 +134913,8 @@
       "name": "Tiradentes",
       "provider": "independent",
       "domain": "tiradentes.mg.gov.br",
-      "confidence": 93,
+      "confidence": 88,
       "flags": [
-        "multiple_mx",
         "spf_softfail",
         "mx_spf_match",
         "provider_classified"
@@ -136253,13 +136257,14 @@
     },
     "BR-5273": {
       "name": "Ubatã",
-      "provider": "independent",
-      "domain": "ubata.com.br",
-      "confidence": 88,
+      "provider": "unknown",
+      "domain": "",
+      "confidence": 0,
       "flags": [
-        "spf_softfail",
-        "mx_spf_match",
-        "provider_classified"
+        "no_domain",
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "BR-5274": {
@@ -138395,13 +138400,13 @@
     },
     "BR-5443": {
       "name": "Vitória da Conquista",
-      "provider": "google",
+      "provider": "unknown",
       "domain": "pmvc.ba.gov.br",
-      "confidence": 88,
+      "confidence": 15,
       "flags": [
-        "spf_softfail",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "BR-5444": {
@@ -138860,9 +138865,8 @@
       "name": "Belo Horizonte",
       "provider": "google",
       "domain": "pbh.gov.br",
-      "confidence": 93,
+      "confidence": 88,
       "flags": [
-        "multiple_mx",
         "spf_softfail",
         "mx_spf_match",
         "provider_classified"
@@ -139925,9 +139929,8 @@
       "name": "Birigui",
       "provider": "independent",
       "domain": "birigui.sp.gov.br",
-      "confidence": 95,
+      "confidence": 90,
       "flags": [
-        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -141066,14 +141069,13 @@
     },
     "BR-691": {
       "name": "Borba",
-      "provider": "unknown",
-      "domain": "",
-      "confidence": 0,
+      "provider": "independent",
+      "domain": "borba.com.br",
+      "confidence": 90,
       "flags": [
-        "no_domain",
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "BR-692": {
@@ -142600,7 +142602,7 @@
     },
     "BR-825": {
       "name": "Caconde",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "caconde.sp.gov.br",
       "confidence": 88,
       "flags": [
@@ -143429,9 +143431,9 @@
       "name": "Campestre da Serra",
       "provider": "independent",
       "domain": "campestredaserra.rs.gov.br",
-      "confidence": 50,
+      "confidence": 85,
       "flags": [
-        "no_spf",
+        "mx_spf_match",
         "provider_classified"
       ]
     },
@@ -150194,7 +150196,7 @@
     },
     "CA-1169": {
       "name": "Harris",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "harris.ca",
       "confidence": 88,
       "flags": [
@@ -150217,7 +150219,7 @@
     },
     "CA-1170": {
       "name": "Harris",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "harris.ca",
       "confidence": 88,
       "flags": [
@@ -150556,14 +150558,13 @@
     },
     "CA-1197": {
       "name": "Head, Clara and Maria",
-      "provider": "microsoft",
-      "domain": "headclaramaria.ca",
-      "confidence": 95,
+      "provider": "independent",
+      "domain": "townshipsofheadclaramaria.ca",
+      "confidence": 90,
       "flags": [
         "spf_strict",
         "mx_spf_match",
-        "provider_classified",
-        "autodiscover_confirms"
+        "provider_classified"
       ]
     },
     "CA-1198": {
@@ -151640,13 +151641,14 @@
     },
     "CA-128": {
       "name": "Aylmer",
-      "provider": "independent",
+      "provider": "microsoft",
       "domain": "aylmer.ca",
-      "confidence": 88,
+      "confidence": 95,
       "flags": [
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
-        "provider_classified"
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "CA-1280": {
@@ -152566,14 +152568,14 @@
     },
     "CA-135": {
       "name": "Baie-D'Urfé",
-      "provider": "independent",
+      "provider": "microsoft",
       "domain": "baie-durfe.qc.ca",
-      "confidence": 78,
+      "confidence": 83,
       "flags": [
         "spf_softfail",
         "independent_mx_with_cloud_spf",
         "provider_classified",
-        "autodiscover_suggests:microsoft"
+        "autodiscover_confirms"
       ]
     },
     "CA-1350": {
@@ -154398,13 +154400,13 @@
     },
     "CA-149": {
       "name": "Balmoral",
-      "provider": "independent",
+      "provider": "unknown",
       "domain": "balmoralnb.com",
-      "confidence": 90,
+      "confidence": 15,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "CA-1490": {
@@ -155861,10 +155863,9 @@
       "name": "Le Granit",
       "provider": "microsoft",
       "domain": "mrcgranit.qc.ca",
-      "confidence": 93,
+      "confidence": 75,
       "flags": [
-        "spf_softfail",
-        "mx_spf_match",
+        "spf_strict",
         "provider_classified",
         "autodiscover_confirms"
       ]
@@ -164169,13 +164170,13 @@
     },
     "CA-2232": {
       "name": "Pelican Narrows",
-      "provider": "google",
-      "domain": "gmail.com",
-      "confidence": 90,
+      "provider": "unknown",
+      "domain": "pelicannarrowsab.ca",
+      "confidence": 15,
       "flags": [
-        "multiple_mx",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "CA-2233": {
@@ -168401,10 +168402,11 @@
       "name": "Saanich",
       "provider": "microsoft",
       "domain": "saanich.ca",
-      "confidence": 85,
+      "confidence": 100,
       "flags": [
+        "multiple_mx",
         "spf_strict",
-        "independent_mx_with_cloud_spf",
+        "mx_spf_match",
         "provider_classified",
         "autodiscover_confirms"
       ]
@@ -168721,14 +168723,12 @@
     },
     "CA-2580": {
       "name": "Saint-Alexandre-de-Kamouraska",
-      "provider": "microsoft",
+      "provider": "independent",
       "domain": "stalexkamouraska.com",
-      "confidence": 93,
+      "confidence": 50,
       "flags": [
-        "spf_softfail",
-        "mx_spf_match",
-        "provider_classified",
-        "autodiscover_confirms"
+        "no_spf",
+        "provider_classified"
       ]
     },
     "CA-2581": {
@@ -169580,13 +169580,13 @@
     },
     "CA-2647": {
       "name": "Saint-Charles-Garnier",
-      "provider": "local-isp",
+      "provider": "unknown",
       "domain": "municipalite.saint-charles-garnier.qc.ca",
-      "confidence": 88,
+      "confidence": 15,
       "flags": [
-        "spf_softfail",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "CA-2648": {
@@ -174624,11 +174624,13 @@
       "name": "Sainte-Clotilde",
       "provider": "microsoft",
       "domain": "ste-clotilde.ca",
-      "confidence": 95,
+      "confidence": 90,
       "flags": [
+        "multiple_mx",
         "spf_strict",
-        "mx_spf_match",
+        "independent_mx_with_cloud_spf",
         "provider_classified",
+        "provider_via_gateway_spf",
         "autodiscover_confirms"
       ]
     },
@@ -177452,13 +177454,13 @@
     },
     "CA-3250": {
       "name": "South Baptiste",
-      "provider": "google",
-      "domain": "gmail.com",
-      "confidence": 90,
+      "provider": "unknown",
+      "domain": "southbaptiste.com",
+      "confidence": 15,
       "flags": [
-        "multiple_mx",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "CA-3251": {
@@ -177907,11 +177909,12 @@
       "name": "Spring Lake",
       "provider": "microsoft",
       "domain": "springlakealberta.com",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
         "spf_strict",
         "mx_spf_match",
-        "provider_classified"
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "CA-3286": {
@@ -180581,13 +180584,14 @@
     },
     "CA-3489": {
       "name": "Torbay",
-      "provider": "independent",
+      "provider": "microsoft",
       "domain": "torbay.ca",
-      "confidence": 80,
+      "confidence": 85,
       "flags": [
         "spf_strict",
         "independent_mx_with_cloud_spf",
-        "provider_classified"
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "CA-349": {
@@ -188331,11 +188335,12 @@
       "name": "Coquitlam",
       "provider": "microsoft",
       "domain": "coquitlam.ca",
-      "confidence": 90,
+      "confidence": 80,
       "flags": [
         "multiple_mx",
         "spf_strict",
         "independent_mx_with_cloud_spf",
+        "multi_provider_spf:aws+knowbe4+microsoft",
         "provider_classified",
         "provider_via_gateway_spf",
         "autodiscover_confirms"
@@ -200408,10 +200413,10 @@
       "name": "Río Hurtado",
       "provider": "independent",
       "domain": "riohurtado.cl",
-      "confidence": 93,
+      "confidence": 95,
       "flags": [
         "multiple_mx",
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_classified"
       ]
@@ -200677,9 +200682,10 @@
       "name": "San Nicolás",
       "provider": "local-isp",
       "domain": "municipalidadsannicolas.cl",
-      "confidence": 50,
+      "confidence": 88,
       "flags": [
-        "no_spf",
+        "spf_softfail",
+        "mx_spf_match",
         "provider_classified"
       ]
     },
@@ -382910,13 +382916,12 @@
     },
     "ES-1415": {
       "name": "Cabana de Bergantiños",
-      "provider": "unknown",
+      "provider": "local-isp",
       "domain": "concello-cabana.com",
-      "confidence": 15,
+      "confidence": 50,
       "flags": [
-        "no_mx",
         "no_spf",
-        "provider_unknown"
+        "provider_classified"
       ]
     },
     "ES-1416": {
@@ -486811,13 +486816,13 @@
     },
     "GE-038": {
       "name": "Lanchkhuti Municipality",
-      "provider": "unknown",
-      "domain": "lanchkhuti.gov.ge",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "GE-039": {
@@ -492833,7 +492838,7 @@
     },
     "GR-064": {
       "name": "Delfi",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "dimosdelfon.gr",
       "confidence": 90,
       "flags": [
@@ -499130,7 +499135,7 @@
     },
     "GT-276": {
       "name": "Santa Catarina Pinula",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "scp.gob.gt",
       "confidence": 88,
       "flags": [
@@ -516391,11 +516396,10 @@
       "name": "Pasuruan",
       "provider": "zoho",
       "domain": "pasuruankota.go.id",
-      "confidence": 53,
+      "confidence": 73,
       "flags": [
         "multiple_mx",
         "spf_softfail",
-        "mx_spf_mismatch",
         "provider_classified"
       ]
     },
@@ -519903,10 +519907,11 @@
       "name": "Andhra Pradesh",
       "provider": "independent",
       "domain": "ap.gov.in",
-      "confidence": 55,
+      "confidence": 95,
       "flags": [
         "multiple_mx",
-        "no_spf",
+        "spf_strict",
+        "mx_spf_match",
         "provider_classified"
       ]
     },
@@ -527243,13 +527248,13 @@
     },
     "KR-011": {
       "name": "Buk District",
-      "provider": "independent",
-      "domain": "cosmo.or.kr",
-      "confidence": 88,
+      "provider": "unknown",
+      "domain": "bukgu.ulsan.kr",
+      "confidence": 15,
       "flags": [
-        "spf_softfail",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "KR-012": {
@@ -527934,13 +527939,13 @@
     },
     "KR-074": {
       "name": "Gyeryong",
-      "provider": "independent",
-      "domain": "korea.kr",
-      "confidence": 90,
+      "provider": "unknown",
+      "domain": "gyeryong.go.kr",
+      "confidence": 15,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "KR-075": {
@@ -560037,13 +560042,12 @@
     },
     "MX-1221": {
       "name": "Pitiquito Municipality",
-      "provider": "unknown",
-      "domain": "pitiquito.gob.mx",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "city.com",
+      "confidence": 50,
       "flags": [
-        "no_mx",
         "no_spf",
-        "provider_unknown"
+        "provider_classified"
       ]
     },
     "MX-1222": {
@@ -606823,14 +606827,13 @@
       "name": "Gausdal",
       "provider": "microsoft",
       "domain": "gausdal.kommune.no",
-      "confidence": 90,
+      "confidence": 85,
       "flags": [
         "multiple_mx",
         "spf_strict",
         "independent_mx_with_cloud_spf",
         "provider_classified",
-        "provider_via_gateway_spf",
-        "autodiscover_confirms"
+        "provider_via_gateway_spf"
       ]
     },
     "NO-3442": {
@@ -661004,7 +661007,7 @@
     },
     "PT-0302": {
       "name": "Portel",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "cm-portel.pt",
       "confidence": 88,
       "flags": [
@@ -675977,14 +675980,14 @@
     },
     "SE-0561": {
       "name": "Åtvidaberg",
-      "provider": "google",
+      "provider": "microsoft",
       "domain": "atvidaberg.se",
-      "confidence": 55,
+      "confidence": 95,
       "flags": [
-        "multiple_mx",
         "spf_strict",
-        "mx_spf_mismatch",
-        "provider_classified"
+        "mx_spf_match",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "SE-0562": {
@@ -704364,12 +704367,13 @@
     },
     "UA-009": {
       "name": "Berezivka Raion",
-      "provider": "independent",
-      "domain": "berezivka.odessa.gov.ua",
-      "confidence": 50,
+      "provider": "unknown",
+      "domain": "berezivka-rda.od.gov.ua",
+      "confidence": 15,
       "flags": [
+        "no_mx",
         "no_spf",
-        "provider_classified"
+        "provider_unknown"
       ]
     },
     "UA-010": {
@@ -704397,14 +704401,13 @@
     },
     "UA-012": {
       "name": "Bilhorod-Dnistrovskyi Raion",
-      "provider": "independent",
-      "domain": "od.gov.ua",
-      "confidence": 93,
+      "provider": "unknown",
+      "domain": "bd-rda.od.gov.ua",
+      "confidence": 15,
       "flags": [
-        "multiple_mx",
-        "spf_softfail",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "UA-014": {
@@ -704444,14 +704447,13 @@
     },
     "UA-017": {
       "name": "Bolhrad Raion",
-      "provider": "independent",
-      "domain": "od.gov.ua",
-      "confidence": 93,
+      "provider": "unknown",
+      "domain": "bolgrad-rda.od.gov.ua",
+      "confidence": 15,
       "flags": [
-        "multiple_mx",
-        "spf_softfail",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "UA-018": {
@@ -714222,8 +714224,7 @@
         "multiple_mx",
         "spf_softfail",
         "mx_spf_match",
-        "provider_classified",
-        "smtp_suggests:microsoft"
+        "provider_classified"
       ]
     },
     "ZA-077": {
@@ -714652,9 +714653,10 @@
       "name": "Mohokare Local Municipality",
       "provider": "independent",
       "domain": "mohokare.gov.za",
-      "confidence": 50,
+      "confidence": 88,
       "flags": [
-        "no_spf",
+        "spf_softfail",
+        "mx_spf_match",
         "provider_classified"
       ]
     },
@@ -715022,11 +715024,12 @@
       "name": "Phokwane Local Municipality",
       "provider": "microsoft",
       "domain": "phokwane.gov.za",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
         "spf_strict",
         "mx_spf_match",
-        "provider_classified"
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "ZA-146": {
@@ -715136,12 +715139,13 @@
       "name": "Raymond Mhlaba Local Municipality",
       "provider": "microsoft",
       "domain": "raymondmhlaba.gov.za",
-      "confidence": 95,
+      "confidence": 100,
       "flags": [
         "multiple_mx",
         "spf_strict",
         "mx_spf_match",
-        "provider_classified"
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "ZA-156": {
