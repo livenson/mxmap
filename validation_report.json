@@ -75704,26 +75704,24 @@
     },
     "BI-114": {
       "name": "Muhuta",
-      "provider": "unknown",
-      "domain": "",
-      "confidence": 0,
+      "provider": "independent",
+      "domain": "muhuta.gov.bi",
+      "confidence": 88,
       "flags": [
-        "no_domain",
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "BI-115": {
       "name": "Mukaza",
-      "provider": "unknown",
-      "domain": "",
-      "confidence": 0,
+      "provider": "independent",
+      "domain": "mukaza.gov.bi",
+      "confidence": 88,
       "flags": [
-        "no_domain",
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "BI-116": {
@@ -75740,14 +75738,13 @@
     },
     "BI-117": {
       "name": "Mwaro",
-      "provider": "unknown",
-      "domain": "",
-      "confidence": 0,
+      "provider": "independent",
+      "domain": "mwaro.gov.bi",
+      "confidence": 88,
       "flags": [
-        "no_domain",
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "BI-118": {
@@ -75776,14 +75773,13 @@
     },
     "BI-120": {
       "name": "Rwibaga",
-      "provider": "unknown",
-      "domain": "",
-      "confidence": 0,
+      "provider": "independent",
+      "domain": "rwibaga.gov.bi",
+      "confidence": 88,
       "flags": [
-        "no_domain",
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "BI-121": {
@@ -138400,13 +138396,13 @@
     },
     "BR-5443": {
       "name": "Vitória da Conquista",
-      "provider": "unknown",
+      "provider": "google",
       "domain": "pmvc.ba.gov.br",
-      "confidence": 15,
+      "confidence": 88,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "BR-5444": {
@@ -145723,10 +145719,9 @@
       "name": "Hlybokaje District",
       "provider": "local-isp",
       "domain": "glubokoe.vitebsk-region.gov.by",
-      "confidence": 88,
+      "confidence": 50,
       "flags": [
-        "spf_softfail",
-        "mx_spf_match",
+        "no_spf",
         "provider_classified"
       ]
     },
@@ -198041,7 +198036,8 @@
       "flags": [
         "spf_softfail",
         "mx_spf_match",
-        "provider_classified"
+        "provider_classified",
+        "smtp_suggests:microsoft"
       ]
     },
     "CL-061": {
@@ -393599,11 +393595,11 @@
     },
     "ES-2257": {
       "name": "Cortes",
-      "provider": "local-isp",
-      "domain": "cortes.es",
-      "confidence": 88,
+      "provider": "independent",
+      "domain": "ayuntamientodecortes.com",
+      "confidence": 90,
       "flags": [
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_classified"
       ]
@@ -442100,8 +442096,7 @@
         "multiple_mx",
         "spf_strict",
         "mx_spf_match",
-        "provider_classified",
-        "smtp_suggests:microsoft"
+        "provider_classified"
       ]
     },
     "ES-608": {
@@ -465639,7 +465634,7 @@
     },
     "ES-7931": {
       "name": "Villaseco de los Reyes",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "ayuntamiento.es",
       "confidence": 88,
       "flags": [
@@ -479135,9 +479130,8 @@
       "name": "Doubs",
       "provider": "microsoft",
       "domain": "doubs.fr",
-      "confidence": 75,
+      "confidence": 70,
       "flags": [
-        "multiple_mx",
         "spf_strict",
         "independent_mx_with_cloud_spf",
         "multi_provider_spf:aws+mailjet+microsoft",
@@ -485860,12 +485854,13 @@
       "name": "South Ayrshire",
       "provider": "microsoft",
       "domain": "south-ayrshire.gov.uk",
-      "confidence": 78,
+      "confidence": 83,
       "flags": [
         "spf_softfail",
         "mx_spf_match",
         "multi_provider_spf:aws+microsoft",
-        "provider_classified"
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "GB-S12000029": {
@@ -505088,7 +505083,8 @@
       "flags": [
         "spf_softfail",
         "mx_spf_match",
-        "provider_classified"
+        "provider_classified",
+        "smtp_suggests:microsoft"
       ]
     },
     "HR-101": {
@@ -523496,9 +523492,9 @@
       "name": "Foggia",
       "provider": "local-isp",
       "domain": "comune.foggia.it",
-      "confidence": 88,
+      "confidence": 90,
       "flags": [
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_classified"
       ]
@@ -556611,8 +556607,7 @@
       "flags": [
         "spf_strict",
         "mx_spf_match",
-        "provider_classified",
-        "smtp_suggests:microsoft"
+        "provider_classified"
       ]
     },
     "MX-044": {
@@ -653992,7 +653987,7 @@
     },
     "PL-0088": {
       "name": "Powiat Świebodziński",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "powiat.swiebodzin.pl",
       "confidence": 88,
       "flags": [
@@ -704367,13 +704362,12 @@
     },
     "UA-009": {
       "name": "Berezivka Raion",
-      "provider": "unknown",
-      "domain": "berezivka-rda.od.gov.ua",
-      "confidence": 15,
+      "provider": "independent",
+      "domain": "berezivka.odessa.gov.ua",
+      "confidence": 50,
       "flags": [
-        "no_mx",
         "no_spf",
-        "provider_unknown"
+        "provider_classified"
       ]
     },
     "UA-010": {
@@ -704401,13 +704395,14 @@
     },
     "UA-012": {
       "name": "Bilhorod-Dnistrovskyi Raion",
-      "provider": "unknown",
-      "domain": "bd-rda.od.gov.ua",
-      "confidence": 15,
+      "provider": "independent",
+      "domain": "od.gov.ua",
+      "confidence": 93,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "UA-014": {
@@ -704447,13 +704442,14 @@
     },
     "UA-017": {
       "name": "Bolhrad Raion",
-      "provider": "unknown",
-      "domain": "bolgrad-rda.od.gov.ua",
-      "confidence": 15,
+      "provider": "independent",
+      "domain": "od.gov.ua",
+      "confidence": 93,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "UA-018": {
