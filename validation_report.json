@@ -38001,7 +38001,7 @@
     },
     "AT-40615": {
       "name": "Rainbach im Mühlkreis",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "gemeinde-rainbach.at",
       "confidence": 50,
       "flags": [
@@ -45950,7 +45950,7 @@
     },
     "AT-61764": {
       "name": "Pischelsdorf am Kulm",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "aon.at",
       "confidence": 90,
       "flags": [
@@ -48688,7 +48688,7 @@
     },
     "AT-70522": {
       "name": "Reith im Alpbachtal",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "reithimalpbachtal.at",
       "confidence": 90,
       "flags": [
@@ -62718,13 +62718,13 @@
     },
     "BD-008": {
       "name": "Sylhet Division",
-      "provider": "unknown",
-      "domain": "sylhetdiv.gov.bd",
-      "confidence": 15,
+      "provider": "independent",
+      "domain": "mopa.gov.bd",
+      "confidence": 88,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "BE-11001": {
@@ -86664,13 +86664,14 @@
     },
     "BR-134": {
       "name": "Alto do Rodrigues",
-      "provider": "independent",
-      "domain": "alto-do-rodrigues.com.br",
-      "confidence": 90,
+      "provider": "unknown",
+      "domain": "",
+      "confidence": 0,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "provider_classified"
+        "no_domain",
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "BR-1340": {
@@ -103537,14 +103538,13 @@
     },
     "BR-2681": {
       "name": "Laje",
-      "provider": "unknown",
-      "domain": "",
-      "confidence": 0,
+      "provider": "independent",
+      "domain": "laje.com.br",
+      "confidence": 90,
       "flags": [
-        "no_domain",
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "BR-2682": {
@@ -105618,14 +105618,13 @@
     },
     "BR-2847": {
       "name": "Mandaguaçu",
-      "provider": "unknown",
-      "domain": "",
-      "confidence": 0,
+      "provider": "independent",
+      "domain": "mandaguacu.com.br",
+      "confidence": 88,
       "flags": [
-        "no_domain",
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "BR-2848": {
@@ -113651,14 +113650,13 @@
     },
     "BR-3485": {
       "name": "Palma Sola",
-      "provider": "independent",
-      "domain": "palmasola.sc.gov.br",
-      "confidence": 93,
+      "provider": "unknown",
+      "domain": "palmasola.atende.net",
+      "confidence": 15,
       "flags": [
-        "multiple_mx",
-        "spf_softfail",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "BR-3486": {
@@ -138776,13 +138774,13 @@
     },
     "BR-5473": {
       "name": "Wenceslau Braz",
-      "provider": "independent",
-      "domain": "wenceslau-braz.com.br",
-      "confidence": 90,
+      "provider": "unknown",
+      "domain": "wbraz.com.br",
+      "confidence": 15,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "BR-5474": {
@@ -146091,7 +146089,7 @@
     },
     "BY-065": {
       "name": "Malaryta district",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "malaryta.by",
       "confidence": 93,
       "flags": [
@@ -165357,14 +165355,13 @@
     },
     "CA-2323": {
       "name": "Ponteix",
-      "provider": "independent",
-      "domain": "sasktel.net",
-      "confidence": 93,
+      "provider": "unknown",
+      "domain": "ponteix.ca",
+      "confidence": 15,
       "flags": [
-        "multiple_mx",
-        "spf_softfail",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "CA-2324": {
@@ -165833,10 +165830,11 @@
       "name": "Big River",
       "provider": "independent",
       "domain": "bigriver.ca",
-      "confidence": 55,
+      "confidence": 93,
       "flags": [
         "multiple_mx",
-        "no_spf",
+        "spf_softfail",
+        "mx_spf_match",
         "provider_classified"
       ]
     },
@@ -165867,13 +165865,13 @@
     },
     "CA-2362": {
       "name": "Portage-du-Fort",
-      "provider": "google",
-      "domain": "gmail.com",
-      "confidence": 90,
+      "provider": "unknown",
+      "domain": "portage-du-fort.com",
+      "confidence": 15,
       "flags": [
-        "multiple_mx",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "CA-2363": {
@@ -165963,10 +165961,11 @@
       "name": "Big River No. 555",
       "provider": "independent",
       "domain": "bigriver.ca",
-      "confidence": 55,
+      "confidence": 93,
       "flags": [
         "multiple_mx",
-        "no_spf",
+        "spf_softfail",
+        "mx_spf_match",
         "provider_classified"
       ]
     },
@@ -179309,14 +179308,13 @@
     },
     "CA-3392": {
       "name": "Sturgis",
-      "provider": "independent",
-      "domain": "sasktel.net",
-      "confidence": 93,
+      "provider": "unknown",
+      "domain": "townofsturgis.com",
+      "confidence": 15,
       "flags": [
-        "multiple_mx",
-        "spf_softfail",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "CA-3393": {
@@ -198036,8 +198034,7 @@
       "flags": [
         "spf_softfail",
         "mx_spf_match",
-        "provider_classified",
-        "smtp_suggests:microsoft"
+        "provider_classified"
       ]
     },
     "CL-061": {
@@ -352089,12 +352086,11 @@
       "name": "Læsø",
       "provider": "microsoft",
       "domain": "laesoe.dk",
-      "confidence": 95,
+      "confidence": 90,
       "flags": [
         "spf_strict",
         "mx_spf_match",
-        "provider_classified",
-        "autodiscover_confirms"
+        "provider_classified"
       ]
     },
     "DK-840": {
@@ -383612,13 +383608,14 @@
     },
     "ES-1470": {
       "name": "Cabrillas",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "ayuntamientodecabrillas.com",
-      "confidence": 15,
+      "confidence": 93,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-1471": {
@@ -408177,13 +408174,13 @@
     },
     "ES-3405": {
       "name": "Huecas",
-      "provider": "unknown",
+      "provider": "local-isp",
       "domain": "huecas.es",
-      "confidence": 15,
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-3406": {
@@ -442096,7 +442093,8 @@
         "multiple_mx",
         "spf_strict",
         "mx_spf_match",
-        "provider_classified"
+        "provider_classified",
+        "smtp_suggests:microsoft"
       ]
     },
     "ES-608": {
@@ -478714,11 +478712,11 @@
     },
     "FR-08105": {
       "name": "Charleville-Mézières",
-      "provider": "google",
-      "domain": "gmail.com",
+      "provider": "local-isp",
+      "domain": "mairie-charlevillemezieres.fr",
       "confidence": 90,
       "flags": [
-        "multiple_mx",
+        "spf_strict",
         "mx_spf_match",
         "provider_classified"
       ]
@@ -478819,7 +478817,7 @@
     },
     "FR-12202": {
       "name": "Rodez",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "rodez.fr",
       "confidence": 55,
       "flags": [
@@ -478992,7 +478990,7 @@
     },
     "FR-18033": {
       "name": "Bourges",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "ville-bourges.fr",
       "confidence": 90,
       "flags": [
@@ -481430,12 +481428,11 @@
       "name": "Épinay-sur-Seine",
       "provider": "microsoft",
       "domain": "epinay-sur-seine.fr",
-      "confidence": 85,
+      "confidence": 95,
       "flags": [
         "spf_strict",
-        "independent_mx_with_cloud_spf",
+        "mx_spf_match",
         "provider_classified",
-        "provider_via_gateway_spf",
         "autodiscover_confirms"
       ]
     },
@@ -485648,14 +485645,13 @@
     },
     "GB-N09000010": {
       "name": "Newry, Mourne and Down",
-      "provider": "microsoft",
-      "domain": "nmandd.org",
-      "confidence": 95,
+      "provider": "unknown",
+      "domain": "newrymournedown.org",
+      "confidence": 15,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "provider_classified",
-        "autodiscover_confirms"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "GB-N09000011": {
@@ -492760,14 +492756,13 @@
     },
     "GR-058": {
       "name": "Chalkideon",
-      "provider": "microsoft",
-      "domain": "culture.gr",
-      "confidence": 93,
+      "provider": "unknown",
+      "domain": "dimoschalkideon.gr",
+      "confidence": 15,
       "flags": [
-        "spf_softfail",
-        "mx_spf_match",
-        "provider_classified",
-        "autodiscover_confirms"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "GR-059": {
@@ -504589,7 +504584,7 @@
     },
     "HR-057": {
       "name": "Korčula",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "korcula.hr",
       "confidence": 88,
       "flags": [
@@ -504668,13 +504663,14 @@
     },
     "HR-064": {
       "name": "Općina Ston",
-      "provider": "independent",
+      "provider": "microsoft",
       "domain": "opcinaston.hr",
-      "confidence": 88,
+      "confidence": 95,
       "flags": [
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
-        "provider_classified"
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "HR-065": {
@@ -504746,7 +504742,7 @@
     },
     "HR-071": {
       "name": "Vela Luka",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "velaluka.hr",
       "confidence": 88,
       "flags": [
@@ -505083,8 +505079,7 @@
       "flags": [
         "spf_softfail",
         "mx_spf_match",
-        "provider_classified",
-        "smtp_suggests:microsoft"
+        "provider_classified"
       ]
     },
     "HR-101": {
@@ -505145,7 +505140,7 @@
     },
     "HR-106": {
       "name": "Sveti Petar u Šumi",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "svpetarusumi.hr",
       "confidence": 88,
       "flags": [
@@ -505167,13 +505162,14 @@
     },
     "HR-108": {
       "name": "Tar-Vabriga",
-      "provider": "independent",
+      "provider": "microsoft",
       "domain": "tar-vabriga.hr",
-      "confidence": 88,
+      "confidence": 95,
       "flags": [
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
-        "provider_classified"
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "HR-109": {
@@ -505817,12 +505813,13 @@
     },
     "HR-166": {
       "name": "Donja Stubica",
-      "provider": "local-isp",
+      "provider": "microsoft",
       "domain": "donjastubica.hr",
-      "confidence": 75,
+      "confidence": 90,
       "flags": [
-        "independent_mx_with_cloud_spf",
-        "provider_classified"
+        "mx_spf_match",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "HR-167": {
@@ -505862,7 +505859,7 @@
     },
     "HR-170": {
       "name": "Jesenje",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "jesenje.hr",
       "confidence": 85,
       "flags": [
@@ -527189,13 +527186,14 @@
     },
     "KR-006": {
       "name": "Boryeong",
-      "provider": "unknown",
-      "domain": "brcn.go.kr",
-      "confidence": 15,
+      "provider": "independent",
+      "domain": "hanmail.net",
+      "confidence": 93,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "KR-007": {
@@ -532541,7 +532539,7 @@
     },
     "LT-34": {
       "name": "Pasvalio rajono savivaldybė",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "pasvalys.lt",
       "confidence": 88,
       "flags": [
@@ -533105,14 +533103,14 @@
     },
     "LU-0213": {
       "name": "Sanem",
-      "provider": "independent",
+      "provider": "microsoft",
       "domain": "sanem.lu",
-      "confidence": 88,
+      "confidence": 95,
       "flags": [
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_classified",
-        "smtp_suggests:microsoft"
+        "autodiscover_confirms"
       ]
     },
     "LU-0214": {
@@ -533348,13 +533346,14 @@
     },
     "LU-0408": {
       "name": "Lorentzweiler",
-      "provider": "local-isp",
+      "provider": "microsoft",
       "domain": "lorentzweiler.lu",
-      "confidence": 78,
+      "confidence": 83,
       "flags": [
         "spf_softfail",
         "independent_mx_with_cloud_spf",
-        "provider_classified"
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "LU-0409": {
@@ -533420,13 +533419,14 @@
     },
     "LU-0504": {
       "name": "Troisvierges",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "troisvierges.lu",
       "confidence": 80,
       "flags": [
         "spf_strict",
         "independent_mx_with_cloud_spf",
-        "provider_classified"
+        "provider_classified",
+        "smtp_suggests:microsoft"
       ]
     },
     "LU-0505": {
@@ -533482,10 +533482,11 @@
       "name": "Erpeldange-sur-Sûre",
       "provider": "independent",
       "domain": "erpeldange.lu",
-      "confidence": 78,
+      "confidence": 68,
       "flags": [
         "spf_softfail",
         "independent_mx_with_cloud_spf",
+        "multi_provider_spf:aws+microsoft",
         "provider_classified",
         "smtp_suggests:microsoft"
       ]
@@ -534784,13 +534785,14 @@
     },
     "LY-020": {
       "name": "Ghadames",
-      "provider": "unknown",
-      "domain": "ghadames.com",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "ghadames.gov.ly",
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "LY-021": {
@@ -556607,7 +556609,8 @@
       "flags": [
         "spf_strict",
         "mx_spf_match",
-        "provider_classified"
+        "provider_classified",
+        "smtp_suggests:microsoft"
       ]
     },
     "MX-044": {
@@ -585048,14 +585051,14 @@
     },
     "MY-026": {
       "name": "Gombak",
-      "provider": "unknown",
-      "domain": "",
-      "confidence": 0,
+      "provider": "independent",
+      "domain": "gombak.com.my",
+      "confidence": 93,
       "flags": [
-        "no_domain",
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "MY-027": {
@@ -637321,13 +637324,13 @@
     },
     "PH-1014": {
       "name": "Pili",
-      "provider": "unknown",
-      "domain": "pili.gov.ph",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "PH-1015": {
@@ -645388,13 +645391,13 @@
     },
     "PH-335": {
       "name": "Cateel",
-      "provider": "unknown",
-      "domain": "cateel.gov.ph",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "PH-336": {
@@ -649166,13 +649169,13 @@
     },
     "PH-667": {
       "name": "Leon",
-      "provider": "unknown",
-      "domain": "leon.gov.ph",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "PH-668": {
@@ -652798,13 +652801,13 @@
     },
     "PH-985": {
       "name": "Passi",
-      "provider": "unknown",
-      "domain": "passicity.gov.ph",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "PH-986": {
@@ -653987,7 +653990,7 @@
     },
     "PL-0088": {
       "name": "Powiat Świebodziński",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "powiat.swiebodzin.pl",
       "confidence": 88,
       "flags": [
@@ -700736,8 +700739,9 @@
       "name": "Adana Province",
       "provider": "local-isp",
       "domain": "adana.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -700747,8 +700751,9 @@
       "name": "Adıyaman Province",
       "provider": "local-isp",
       "domain": "adiyaman.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -700758,8 +700763,9 @@
       "name": "Afyonkarahisar Province",
       "provider": "local-isp",
       "domain": "afyonkarahisar.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -700769,8 +700775,9 @@
       "name": "Aksaray Province",
       "provider": "local-isp",
       "domain": "aksaray.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -700780,8 +700787,9 @@
       "name": "Amasya Province",
       "provider": "local-isp",
       "domain": "amasya.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -700791,8 +700799,9 @@
       "name": "Ankara Province",
       "provider": "local-isp",
       "domain": "ankara.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -700802,8 +700811,9 @@
       "name": "Antalya Province",
       "provider": "local-isp",
       "domain": "antalya.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -700813,8 +700823,9 @@
       "name": "Ardahan Province",
       "provider": "local-isp",
       "domain": "ardahan.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -700824,8 +700835,9 @@
       "name": "Artvin Province",
       "provider": "local-isp",
       "domain": "artvin.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -700835,8 +700847,9 @@
       "name": "Aydın Province",
       "provider": "local-isp",
       "domain": "aydin.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -700846,8 +700859,9 @@
       "name": "Ağrı Province",
       "provider": "local-isp",
       "domain": "agri.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -700868,8 +700882,9 @@
       "name": "Bartın Province",
       "provider": "local-isp",
       "domain": "bartin.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -700879,8 +700894,9 @@
       "name": "Batman Province",
       "provider": "local-isp",
       "domain": "batman.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -700890,8 +700906,9 @@
       "name": "Bayburt Province",
       "provider": "local-isp",
       "domain": "bayburt.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -700912,8 +700929,9 @@
       "name": "Bingöl Province",
       "provider": "local-isp",
       "domain": "bingol.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -700923,8 +700941,9 @@
       "name": "Bitlis Province",
       "provider": "local-isp",
       "domain": "bitlis.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -700934,8 +700953,9 @@
       "name": "Bolu Province",
       "provider": "local-isp",
       "domain": "bolu.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -700945,8 +700965,9 @@
       "name": "Burdur Province",
       "provider": "local-isp",
       "domain": "burdur.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -700956,8 +700977,9 @@
       "name": "Bursa Province",
       "provider": "local-isp",
       "domain": "bursa.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -700967,8 +700989,9 @@
       "name": "Denizli Province",
       "provider": "local-isp",
       "domain": "denizli.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -700990,8 +701013,9 @@
       "name": "Düzce Province",
       "provider": "local-isp",
       "domain": "duzce.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701013,8 +701037,9 @@
       "name": "Elazığ Province",
       "provider": "local-isp",
       "domain": "elazig.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701024,8 +701049,9 @@
       "name": "Erzincan Province",
       "provider": "local-isp",
       "domain": "erzincan.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701035,8 +701061,9 @@
       "name": "Erzurum Province",
       "provider": "local-isp",
       "domain": "erzurum.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701046,8 +701073,9 @@
       "name": "Eskişehir Province",
       "provider": "local-isp",
       "domain": "eskisehir.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701057,8 +701085,9 @@
       "name": "Gaziantep Province",
       "provider": "local-isp",
       "domain": "gaziantep.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701068,8 +701097,9 @@
       "name": "Giresun Province",
       "provider": "local-isp",
       "domain": "giresun.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701090,8 +701120,9 @@
       "name": "Hakkâri Province",
       "provider": "local-isp",
       "domain": "hakkari.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701101,8 +701132,9 @@
       "name": "Hatay Province",
       "provider": "local-isp",
       "domain": "hatay.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701112,8 +701144,9 @@
       "name": "Isparta Province",
       "provider": "local-isp",
       "domain": "isparta.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701134,8 +701167,9 @@
       "name": "Iğdır Province",
       "provider": "local-isp",
       "domain": "igdir.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701145,8 +701179,9 @@
       "name": "Kahramanmaraş Province",
       "provider": "local-isp",
       "domain": "kahramanmaras.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701156,8 +701191,9 @@
       "name": "Karabük Province",
       "provider": "local-isp",
       "domain": "karabuk.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701167,8 +701203,9 @@
       "name": "Karaman Province",
       "provider": "local-isp",
       "domain": "karaman.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701178,8 +701215,9 @@
       "name": "Kars Province",
       "provider": "local-isp",
       "domain": "kars.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701189,8 +701227,9 @@
       "name": "Kastamonu Province",
       "provider": "local-isp",
       "domain": "kastamonu.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701200,8 +701239,9 @@
       "name": "Kayseri Province",
       "provider": "local-isp",
       "domain": "kayseri.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701223,8 +701263,9 @@
       "name": "Kocaeli Province",
       "provider": "local-isp",
       "domain": "kocaeli.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701234,8 +701275,9 @@
       "name": "Konya Province",
       "provider": "local-isp",
       "domain": "konya.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701245,8 +701287,9 @@
       "name": "Kütahya Province",
       "provider": "local-isp",
       "domain": "kutahya.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701256,8 +701299,9 @@
       "name": "Kırklareli Province",
       "provider": "local-isp",
       "domain": "kirklareli.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701267,8 +701311,9 @@
       "name": "Kırıkkale Province",
       "provider": "local-isp",
       "domain": "kirikkale.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701278,8 +701323,9 @@
       "name": "Kırşehir Province",
       "provider": "local-isp",
       "domain": "kirsehir.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701289,8 +701335,9 @@
       "name": "Malatya Province",
       "provider": "local-isp",
       "domain": "malatya.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701300,8 +701347,9 @@
       "name": "Manisa Province",
       "provider": "local-isp",
       "domain": "manisa.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701323,8 +701371,9 @@
       "name": "Mersin Province",
       "provider": "local-isp",
       "domain": "mersin.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701334,8 +701383,9 @@
       "name": "Muğla Province",
       "provider": "local-isp",
       "domain": "mugla.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701345,8 +701395,9 @@
       "name": "Muş Province",
       "provider": "local-isp",
       "domain": "mus.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701356,8 +701407,9 @@
       "name": "Nevşehir Province",
       "provider": "local-isp",
       "domain": "nevsehir.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701367,8 +701419,9 @@
       "name": "Niğde Province",
       "provider": "local-isp",
       "domain": "nigde.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701378,8 +701431,9 @@
       "name": "Ordu Province",
       "provider": "local-isp",
       "domain": "ordu.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701389,8 +701443,9 @@
       "name": "Osmaniye Province",
       "provider": "local-isp",
       "domain": "osmaniye.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701400,8 +701455,9 @@
       "name": "Rize Province",
       "provider": "local-isp",
       "domain": "rize.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701411,8 +701467,9 @@
       "name": "Sakarya Province",
       "provider": "local-isp",
       "domain": "sakarya.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701422,8 +701479,9 @@
       "name": "Samsun Province",
       "provider": "local-isp",
       "domain": "samsun.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701433,8 +701491,9 @@
       "name": "Siirt Province",
       "provider": "local-isp",
       "domain": "siirt.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701444,8 +701503,9 @@
       "name": "Sinop Province",
       "provider": "local-isp",
       "domain": "sinop.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701455,8 +701515,9 @@
       "name": "Sivas Province",
       "provider": "local-isp",
       "domain": "sivas.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701466,8 +701527,9 @@
       "name": "Tekirdağ Province",
       "provider": "local-isp",
       "domain": "tekirdag.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701477,8 +701539,9 @@
       "name": "Tokat Province",
       "provider": "local-isp",
       "domain": "tokat.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701488,8 +701551,9 @@
       "name": "Trabzon Province",
       "provider": "local-isp",
       "domain": "trabzon.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701499,8 +701563,9 @@
       "name": "Tunceli Province",
       "provider": "local-isp",
       "domain": "tunceli.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701510,8 +701575,9 @@
       "name": "Uşak Province",
       "provider": "local-isp",
       "domain": "usak.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701521,8 +701587,9 @@
       "name": "Van Province",
       "provider": "local-isp",
       "domain": "van.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701532,8 +701599,9 @@
       "name": "Yalova Province",
       "provider": "local-isp",
       "domain": "yalova.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701543,8 +701611,9 @@
       "name": "Yozgat Province",
       "provider": "local-isp",
       "domain": "yozgat.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701554,8 +701623,9 @@
       "name": "Zonguldak Province",
       "provider": "local-isp",
       "domain": "zonguldak.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701565,8 +701635,9 @@
       "name": "Çanakkale Province",
       "provider": "local-isp",
       "domain": "canakkale.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701576,8 +701647,9 @@
       "name": "Çankırı Province",
       "provider": "local-isp",
       "domain": "cankiri.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701587,8 +701659,9 @@
       "name": "Çorum Province",
       "provider": "local-isp",
       "domain": "corum.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701598,8 +701671,9 @@
       "name": "İzmir Province",
       "provider": "local-isp",
       "domain": "izmir.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701609,8 +701683,9 @@
       "name": "Şanlıurfa Province",
       "provider": "local-isp",
       "domain": "sanliurfa.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
@@ -701620,8 +701695,9 @@
       "name": "Şırnak Province",
       "provider": "local-isp",
       "domain": "sirnak.gov.tr",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified"
