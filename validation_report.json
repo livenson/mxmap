@@ -38001,7 +38001,7 @@
     },
     "AT-40615": {
       "name": "Rainbach im Mühlkreis",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "gemeinde-rainbach.at",
       "confidence": 50,
       "flags": [
@@ -48688,7 +48688,7 @@
     },
     "AT-70522": {
       "name": "Reith im Alpbachtal",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "reithimalpbachtal.at",
       "confidence": 90,
       "flags": [
@@ -54377,13 +54377,12 @@
       "name": "Gilgandra Shire",
       "provider": "microsoft",
       "domain": "gilgandra.nsw.gov.au",
-      "confidence": 85,
+      "confidence": 95,
       "flags": [
         "multiple_mx",
         "spf_strict",
-        "independent_mx_with_cloud_spf",
-        "provider_classified",
-        "provider_via_gateway_spf"
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "AU-227": {
@@ -54639,13 +54638,14 @@
       "name": "Inverell Shire",
       "provider": "microsoft",
       "domain": "inverell.nsw.gov.au",
-      "confidence": 85,
+      "confidence": 90,
       "flags": [
         "multiple_mx",
         "spf_strict",
         "independent_mx_with_cloud_spf",
         "provider_classified",
-        "provider_via_gateway_spf"
+        "provider_via_gateway_spf",
+        "autodiscover_confirms"
       ]
     },
     "AU-248": {
@@ -54748,8 +54748,9 @@
       "name": "Kingborough Council",
       "provider": "microsoft",
       "domain": "kingborough.tas.gov.au",
-      "confidence": 95,
+      "confidence": 100,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified",
@@ -54937,8 +54938,9 @@
       "name": "MacDonnell Region",
       "provider": "microsoft",
       "domain": "macdonnell.nt.gov.au",
-      "confidence": 95,
+      "confidence": 100,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "provider_classified",
@@ -54972,8 +54974,9 @@
       "name": "Maranoa Region",
       "provider": "microsoft",
       "domain": "maranoa.qld.gov.au",
-      "confidence": 85,
+      "confidence": 90,
       "flags": [
+        "multiple_mx",
         "spf_strict",
         "mx_spf_match",
         "multi_provider_spf:google+mailchimp+microsoft+sendgrid",
@@ -165355,13 +165358,14 @@
     },
     "CA-2323": {
       "name": "Ponteix",
-      "provider": "unknown",
-      "domain": "ponteix.ca",
-      "confidence": 15,
+      "provider": "independent",
+      "domain": "sasktel.net",
+      "confidence": 93,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "CA-2324": {
@@ -198034,7 +198038,8 @@
       "flags": [
         "spf_softfail",
         "mx_spf_match",
-        "provider_classified"
+        "provider_classified",
+        "smtp_suggests:microsoft"
       ]
     },
     "CL-061": {
@@ -198120,14 +198125,14 @@
     },
     "CL-068": {
       "name": "Constitución",
-      "provider": "microsoft",
+      "provider": "independent",
       "domain": "constitucion.cl",
-      "confidence": 95,
+      "confidence": 80,
       "flags": [
         "spf_strict",
-        "mx_spf_match",
+        "independent_mx_with_cloud_spf",
         "provider_classified",
-        "autodiscover_confirms"
+        "autodiscover_suggests:microsoft"
       ]
     },
     "CL-069": {
@@ -198193,9 +198198,8 @@
       "name": "Coyhaique",
       "provider": "microsoft",
       "domain": "coyhaique.cl",
-      "confidence": 95,
+      "confidence": 90,
       "flags": [
-        "spf_strict",
         "mx_spf_match",
         "provider_classified",
         "autodiscover_confirms"
@@ -222899,14 +222903,13 @@
     },
     "CZ-541656": {
       "name": "Rakovník",
-      "provider": "microsoft",
-      "domain": "murako.cz",
-      "confidence": 85,
+      "provider": "unknown",
+      "domain": "mesto-rakovnik.cz",
+      "confidence": 15,
       "flags": [
-        "spf_strict",
-        "independent_mx_with_cloud_spf",
-        "provider_classified",
-        "autodiscover_confirms"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "CZ-544256": {
@@ -223396,7 +223399,7 @@
     },
     "CZ-559075": {
       "name": "Kralovice",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "kralovice.cz",
       "confidence": 88,
       "flags": [
@@ -223595,7 +223598,7 @@
     },
     "CZ-563889": {
       "name": "Liberec",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "liberec.cz",
       "confidence": 93,
       "flags": [
@@ -374243,7 +374246,7 @@
     },
     "EC-132": {
       "name": "Palora Canton",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "palora.gob.ec",
       "confidence": 90,
       "flags": [
@@ -396835,13 +396838,13 @@
     },
     "ES-2512": {
       "name": "El Hoyo de Pinares",
-      "provider": "google",
-      "domain": "gmail.com",
-      "confidence": 90,
+      "provider": "unknown",
+      "domain": "elhoyodepinares.es",
+      "confidence": 15,
       "flags": [
-        "multiple_mx",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "ES-2513": {
@@ -442093,8 +442096,7 @@
         "multiple_mx",
         "spf_strict",
         "mx_spf_match",
-        "provider_classified",
-        "smtp_suggests:microsoft"
+        "provider_classified"
       ]
     },
     "ES-608": {
@@ -465632,7 +465634,7 @@
     },
     "ES-7931": {
       "name": "Villaseco de los Reyes",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "ayuntamiento.es",
       "confidence": 88,
       "flags": [
@@ -494507,7 +494509,7 @@
     },
     "GR-210": {
       "name": "Nikaia-Agios Ioannis Renti",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "nikaia-rentis.gov.gr",
       "confidence": 78,
       "flags": [
@@ -494542,7 +494544,7 @@
     },
     "GR-213": {
       "name": "North Kynouria",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "voreiakynouria.gov.gr",
       "confidence": 90,
       "flags": [
@@ -494611,7 +494613,7 @@
     },
     "GR-219": {
       "name": "Oreokastro",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "oraiokastro.gr",
       "confidence": 90,
       "flags": [
@@ -494808,7 +494810,7 @@
     },
     "GR-236": {
       "name": "Peania",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "paiania.gov.gr",
       "confidence": 90,
       "flags": [
@@ -494994,7 +494996,7 @@
     },
     "GR-252": {
       "name": "Pydna-Kolindros",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "pydnaskolindrou.gr",
       "confidence": 88,
       "flags": [
@@ -497208,7 +497210,7 @@
     },
     "GT-112": {
       "name": "Mataquescuintla",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "munimataquescuintla.gob.gt",
       "confidence": 88,
       "flags": [
@@ -505079,7 +505081,8 @@
       "flags": [
         "spf_softfail",
         "mx_spf_match",
-        "provider_classified"
+        "provider_classified",
+        "smtp_suggests:microsoft"
       ]
     },
     "HR-101": {
@@ -509055,7 +509058,7 @@
     },
     "HR-454": {
       "name": "Nuštar",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "nustar.hr",
       "confidence": 88,
       "flags": [
@@ -509145,7 +509148,7 @@
     },
     "HR-462": {
       "name": "Trpinja",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "opcinatrpinja.hr",
       "confidence": 88,
       "flags": [
@@ -524772,9 +524775,8 @@
       "name": "Makueni County",
       "provider": "independent",
       "domain": "makueni.go.ke",
-      "confidence": 93,
+      "confidence": 88,
       "flags": [
-        "multiple_mx",
         "spf_softfail",
         "mx_spf_match",
         "provider_classified"
@@ -524860,7 +524862,8 @@
       "flags": [
         "spf_softfail",
         "mx_spf_match",
-        "provider_classified"
+        "provider_classified",
+        "smtp_suggests:microsoft"
       ]
     },
     "KE-031": {
@@ -527186,14 +527189,13 @@
     },
     "KR-006": {
       "name": "Boryeong",
-      "provider": "independent",
-      "domain": "hanmail.net",
-      "confidence": 93,
+      "provider": "unknown",
+      "domain": "brcn.go.kr",
+      "confidence": 15,
       "flags": [
-        "multiple_mx",
-        "spf_softfail",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "KR-007": {
@@ -528137,13 +528139,14 @@
     },
     "KR-093": {
       "name": "Jangheung County",
-      "provider": "unknown",
-      "domain": "jangheung.go.kr",
-      "confidence": 15,
+      "provider": "independent",
+      "domain": "naver.com",
+      "confidence": 93,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "KR-094": {
@@ -528502,10 +528505,10 @@
     "KR-127": {
       "name": "Ongjin County",
       "provider": "independent",
-      "domain": "ongjin.or.kr",
-      "confidence": 88,
+      "domain": "korea.kr",
+      "confidence": 90,
       "flags": [
-        "spf_softfail",
+        "spf_strict",
         "mx_spf_match",
         "provider_classified"
       ]
@@ -529229,10 +529232,10 @@
       "name": "Yuseong District",
       "provider": "independent",
       "domain": "yuseong.go.kr",
-      "confidence": 88,
+      "confidence": 78,
       "flags": [
         "spf_softfail",
-        "mx_spf_match",
+        "independent_mx_with_cloud_spf",
         "provider_classified"
       ]
     },
@@ -535201,12 +535204,14 @@
     },
     "LY-055": {
       "name": "Ubari",
-      "provider": "independent",
-      "domain": "ubari.ly",
-      "confidence": 50,
+      "provider": "unknown",
+      "domain": "",
+      "confidence": 0,
       "flags": [
+        "no_domain",
+        "no_mx",
         "no_spf",
-        "provider_classified"
+        "provider_unknown"
       ]
     },
     "LY-056": {
@@ -556609,8 +556614,7 @@
       "flags": [
         "spf_strict",
         "mx_spf_match",
-        "provider_classified",
-        "smtp_suggests:microsoft"
+        "provider_classified"
       ]
     },
     "MX-044": {
@@ -653141,7 +653145,7 @@
     },
     "PL-0012": {
       "name": "Powiat Lubański",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "powiatluban.pl",
       "confidence": 90,
       "flags": [
@@ -653163,7 +653167,7 @@
     },
     "PL-0014": {
       "name": "Powiat Lwówecki",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "powiatlwowecki.pl",
       "confidence": 95,
       "flags": [
@@ -659891,7 +659895,7 @@
     },
     "PT-0209": {
       "name": "Trofa",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "mun-trofa.pt",
       "confidence": 88,
       "flags": [
@@ -660219,7 +660223,7 @@
     },
     "PT-0237": {
       "name": "Barreiro",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "cm-barreiro.pt",
       "confidence": 95,
       "flags": [
@@ -660567,7 +660571,7 @@
     },
     "PT-0266": {
       "name": "Sabrosa",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "cm-sabrosa.pt",
       "confidence": 88,
       "flags": [
@@ -662281,9 +662285,9 @@
       "name": "Hohenau",
       "provider": "independent",
       "domain": "hohenau.gov.py",
-      "confidence": 90,
+      "confidence": 88,
       "flags": [
-        "spf_strict",
+        "spf_softfail",
         "mx_spf_match",
         "provider_classified"
       ]
@@ -662729,9 +662733,9 @@
       "name": "Luque",
       "provider": "independent",
       "domain": "luque.gov.py",
-      "confidence": 90,
+      "confidence": 88,
       "flags": [
-        "spf_strict",
+        "spf_softfail",
         "mx_spf_match",
         "provider_classified"
       ]
@@ -666546,13 +666550,13 @@
     },
     "RS-164": {
       "name": "Valjevo City",
-      "provider": "local-isp",
-      "domain": "valjevo.org.rs",
-      "confidence": 90,
+      "provider": "unknown",
+      "domain": "valjevo.rs",
+      "confidence": 15,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "RS-165": {
@@ -666855,7 +666859,7 @@
     },
     "RS-197": {
       "name": "Žagubica Municipality",
-      "provider": "local-isp",
+      "provider": "independent",
       "domain": "zagubica.org.rs",
       "confidence": 90,
       "flags": [
@@ -683524,12 +683528,12 @@
     },
     "SK-0108": {
       "name": "Senec",
-      "provider": "local-isp",
+      "provider": "microsoft",
       "domain": "senec.sk",
-      "confidence": 88,
+      "confidence": 78,
       "flags": [
         "spf_softfail",
-        "mx_spf_match",
+        "independent_mx_with_cloud_spf",
         "provider_classified"
       ]
     },
@@ -690920,13 +690924,14 @@
     },
     "SV-039": {
       "name": "Colón",
-      "provider": "local-isp",
-      "domain": "colon.gob.sv",
-      "confidence": 88,
+      "provider": "unknown",
+      "domain": "",
+      "confidence": 0,
       "flags": [
-        "spf_softfail",
-        "mx_spf_match",
-        "provider_classified"
+        "no_domain",
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "SV-040": {
@@ -696306,14 +696311,14 @@
     },
     "TJ-028": {
       "name": "Muminobod District",
-      "provider": "independent",
-      "domain": "muminobod.tj",
-      "confidence": 93,
+      "provider": "unknown",
+      "domain": "",
+      "confidence": 0,
       "flags": [
-        "multiple_mx",
-        "spf_softfail",
-        "mx_spf_match",
-        "provider_classified"
+        "no_domain",
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "TJ-029": {
@@ -705583,9 +705588,9 @@
       "name": "Rivne Raion",
       "provider": "independent",
       "domain": "rivnerada.gov.ua",
-      "confidence": 90,
+      "confidence": 88,
       "flags": [
-        "spf_strict",
+        "spf_softfail",
         "mx_spf_match",
         "provider_classified"
       ]
@@ -706327,8 +706332,9 @@
       "name": "Bududa District",
       "provider": "independent",
       "domain": "bududa.go.ug",
-      "confidence": 88,
+      "confidence": 93,
       "flags": [
+        "multiple_mx",
         "spf_softfail",
         "mx_spf_match",
         "provider_classified"
@@ -714296,7 +714302,8 @@
         "multiple_mx",
         "spf_softfail",
         "mx_spf_match",
-        "provider_classified"
+        "provider_classified",
+        "smtp_suggests:microsoft"
       ]
     },
     "ZA-077": {
@@ -715691,11 +715698,12 @@
       "name": "uMfolozi Local Municipality",
       "provider": "microsoft",
       "domain": "umfolozi.gov.za",
-      "confidence": 90,
+      "confidence": 95,
       "flags": [
         "spf_strict",
         "mx_spf_match",
-        "provider_classified"
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "ZA-198": {
