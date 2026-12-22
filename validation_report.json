@@ -1,7 +1,7 @@
 {
   "total": 61641,
-  "average_score": 82.3,
-  "high_confidence_pct": 82.8,
+  "average_score": 82.8,
+  "high_confidence_pct": 83.5,
   "quality_passed": true,
   "entries": {
     "AD-02": {
@@ -55117,7 +55117,7 @@
     "AU-285": {
       "name": "Municipality of Camperdown",
       "provider": "independent",
-      "domain": "camperdown.com.au",
+      "domain": "camperdown.au",
       "confidence": 90,
       "flags": [
         "spf_strict",
@@ -56788,13 +56788,14 @@
     },
     "AU-421": {
       "name": "Shire of Donnybrook-Balingup",
-      "provider": "unknown",
-      "domain": "donnybrook-balingup.wa.gov.au",
-      "confidence": 15,
+      "provider": "microsoft",
+      "domain": "donnybrook.wa.gov.au",
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "AU-422": {
@@ -63745,13 +63746,14 @@
     },
     "BE-21017": {
       "name": "Watermaal-Bosvoorde",
-      "provider": "unknown",
-      "domain": "watermael-boitsfort.be",
-      "confidence": 15,
+      "provider": "microsoft",
+      "domain": "arp-gan.be",
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "BE-21018": {
@@ -197812,13 +197814,14 @@
     },
     "CL-039": {
       "name": "Cerro Navia",
-      "provider": "unknown",
-      "domain": "cerronavia.com",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "domainmarket.com",
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "CL-040": {
@@ -222790,8 +222793,7 @@
         "multiple_mx",
         "spf_softfail",
         "mx_spf_match",
-        "provider_classified",
-        "smtp_suggests:microsoft"
+        "provider_classified"
       ]
     },
     "CZ-537454": {
@@ -223574,7 +223576,8 @@
       "flags": [
         "spf_softfail",
         "mx_spf_match",
-        "provider_classified"
+        "provider_classified",
+        "smtp_suggests:microsoft"
       ]
     },
     "CZ-563510": {
@@ -373095,13 +373098,13 @@
     },
     "EC-028": {
       "name": "Carlos Julio Arosemena Tola Canton",
-      "provider": "unknown",
-      "domain": "gadarosemenatola.gob.ec",
-      "confidence": 15,
+      "provider": "independent",
+      "domain": "arosemenatola.gob.ec",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "EC-029": {
@@ -377253,13 +377256,15 @@
     },
     "ES-064": {
       "name": "Acedera",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "acedera.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-065": {
@@ -377302,13 +377307,15 @@
     },
     "ES-068": {
       "name": "Aceuchal",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "aceuchal.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-069": {
@@ -377760,13 +377767,13 @@
     },
     "ES-1007": {
       "name": "Becedillas",
-      "provider": "unknown",
-      "domain": "becedillas.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-1008": {
@@ -379082,13 +379089,14 @@
     },
     "ES-111": {
       "name": "Agulo",
-      "provider": "unknown",
-      "domain": "eadmin.agulo.org",
-      "confidence": 15,
+      "provider": "microsoft",
+      "domain": "aytoagulo.com",
+      "confidence": 93,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "ES-1110": {
@@ -379439,13 +379447,15 @@
     },
     "ES-1138": {
       "name": "Benquerencia de la Serena",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "benquerenciadelaserena.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-1139": {
@@ -379647,13 +379657,13 @@
     },
     "ES-1154": {
       "name": "Bercial de Zapardiel",
-      "provider": "unknown",
-      "domain": "bercialdezapardiel.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "telefonica.net",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-1155": {
@@ -379819,13 +379829,15 @@
     },
     "ES-1168": {
       "name": "Berlanga",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "berlanga.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-1169": {
@@ -380094,13 +380106,15 @@
     },
     "ES-119": {
       "name": "Ahillones",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "ahillones.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-1190": {
@@ -380411,13 +380425,15 @@
     },
     "ES-1214": {
       "name": "Bienvenida",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "bienvenida.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-1215": {
@@ -380700,24 +380716,23 @@
     },
     "ES-1238": {
       "name": "Blascomillán",
-      "provider": "unknown",
-      "domain": "blascomillan.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-1239": {
       "name": "Blasconuño de Matacabras",
-      "provider": "unknown",
-      "domain": "blasconunodematacabras.es",
-      "confidence": 15,
+      "provider": "independent",
+      "domain": "yahoo.es",
+      "confidence": 85,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-124": {
@@ -380733,13 +380748,13 @@
     },
     "ES-1240": {
       "name": "Blascosancho",
-      "provider": "unknown",
-      "domain": "blascosancho.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-1241": {
@@ -380950,13 +380965,15 @@
     },
     "ES-1258": {
       "name": "Bodonal de la Sierra",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "bodonaldelasierra.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-1259": {
@@ -381020,13 +381037,13 @@
     },
     "ES-1263": {
       "name": "Bohoyo",
-      "provider": "unknown",
-      "domain": "bohoyo.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-1264": {
@@ -383130,13 +383147,15 @@
     },
     "ES-1432": {
       "name": "Cabeza del Buey",
-      "provider": "unknown",
+      "provider": "microsoft",
       "domain": "cabezadelbuey.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-1433": {
@@ -383153,13 +383172,15 @@
     },
     "ES-1434": {
       "name": "Cabeza la Vaca",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "cabezalavaca.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-1435": {
@@ -383248,24 +383269,24 @@
     },
     "ES-1441": {
       "name": "Cabezas de Alambre",
-      "provider": "unknown",
-      "domain": "cabezasdealambre.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-1442": {
       "name": "Cabezas del Pozo",
-      "provider": "unknown",
-      "domain": "cabezasdelpozo.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-1443": {
@@ -383844,13 +383865,14 @@
     },
     "ES-1489": {
       "name": "Calahorra de Boedo",
-      "provider": "unknown",
-      "domain": "calahorradeboedo.dip-palencia.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "calahorradeboedo.es",
+      "confidence": 93,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-149": {
@@ -383978,13 +384000,15 @@
     },
     "ES-150": {
       "name": "Alange",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "alange.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-1500": {
@@ -384371,13 +384395,14 @@
     },
     "ES-1530": {
       "name": "Calzada de los Molinos",
-      "provider": "unknown",
-      "domain": "calzadadelosmolinos.dip-palencia.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "calzadadelosmolinos.es",
+      "confidence": 93,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-1531": {
@@ -384417,13 +384442,15 @@
     },
     "ES-1534": {
       "name": "Calzadilla de los Barros",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "calzadilladelosbarros.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-1535": {
@@ -384483,13 +384510,14 @@
     },
     "ES-154": {
       "name": "Alar del Rey",
-      "provider": "unknown",
-      "domain": "alardelrey.dip-palencia.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "alardelrey.es",
+      "confidence": 93,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-1540": {
@@ -384839,13 +384867,15 @@
     },
     "ES-1568": {
       "name": "Campillo de Llerena",
-      "provider": "unknown",
+      "provider": "microsoft",
       "domain": "campillodellerena.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-1569": {
@@ -385819,13 +385849,14 @@
     },
     "ES-1645": {
       "name": "Cantiveros",
-      "provider": "unknown",
-      "domain": "cantiveros.es",
-      "confidence": 15,
+      "provider": "microsoft",
+      "domain": "hotmail.com",
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "ES-1646": {
@@ -385948,13 +385979,15 @@
     },
     "ES-1655": {
       "name": "Capilla",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "capilla.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-1656": {
@@ -386590,13 +386623,15 @@
     },
     "ES-1706": {
       "name": "Carmonita",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "carmonita.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-1707": {
@@ -387225,13 +387260,15 @@
     },
     "ES-1756": {
       "name": "Casas de Don Pedro",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "casasdedonpedro.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-1757": {
@@ -387341,13 +387378,15 @@
     },
     "ES-1765": {
       "name": "Casas de Reina",
-      "provider": "unknown",
+      "provider": "microsoft",
       "domain": "casasdereina.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-1766": {
@@ -387423,13 +387462,13 @@
     },
     "ES-1771": {
       "name": "Casas del Puerto de Villatoro",
-      "provider": "unknown",
-      "domain": "casasdelpuerto.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-1772": {
@@ -387490,13 +387529,12 @@
     },
     "ES-1777": {
       "name": "Casasola",
-      "provider": "unknown",
-      "domain": "casasola.es",
-      "confidence": 15,
+      "provider": "independent",
+      "domain": "yahoo.es",
+      "confidence": 85,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-1778": {
@@ -388055,13 +388093,12 @@
     },
     "ES-1821": {
       "name": "Castellanos de Zapardiel",
-      "provider": "unknown",
-      "domain": "castellanosdezapardiel.es",
-      "confidence": 15,
+      "provider": "independent",
+      "domain": "yahoo.es",
+      "confidence": 85,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-1822": {
@@ -388601,13 +388638,15 @@
     },
     "ES-1864": {
       "name": "Castilblanco",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "castilblanco.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-1865": {
@@ -391151,13 +391190,15 @@
     },
     "ES-2064": {
       "name": "Cheles",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "cheles.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-2065": {
@@ -392033,13 +392074,14 @@
     },
     "ES-2135": {
       "name": "Cisla",
-      "provider": "unknown",
-      "domain": "cisla.es",
-      "confidence": 15,
+      "provider": "microsoft",
+      "domain": "hotmail.com",
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "ES-2136": {
@@ -392557,13 +392599,13 @@
     },
     "ES-2177": {
       "name": "Collado de Contreras",
-      "provider": "unknown",
-      "domain": "colladodecontreras.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-2178": {
@@ -392591,13 +392633,15 @@
     },
     "ES-218": {
       "name": "Alburquerque",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "alburquerque.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-2180": {
@@ -393011,13 +393055,13 @@
     },
     "ES-2212": {
       "name": "Constanzana",
-      "provider": "unknown",
-      "domain": "constanzana.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-2213": {
@@ -393193,13 +393237,15 @@
     },
     "ES-2227": {
       "name": "Cordobilla de Lácara",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "cordobilladelacara.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-2228": {
@@ -393511,13 +393557,15 @@
     },
     "ES-2252": {
       "name": "Corte de Peleas",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "cortedepeleas.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-2253": {
@@ -393684,13 +393732,14 @@
     },
     "ES-2266": {
       "name": "Corvera de Asturias",
-      "provider": "unknown",
-      "domain": "corvera.es",
-      "confidence": 15,
+      "provider": "microsoft",
+      "domain": "ayto-corvera.es",
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "ES-2267": {
@@ -393956,13 +394005,13 @@
     },
     "ES-2288": {
       "name": "Crespos",
-      "provider": "unknown",
-      "domain": "crespos.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-2289": {
@@ -394568,13 +394617,13 @@
     },
     "ES-2335": {
       "name": "Cuevas del Valle",
-      "provider": "unknown",
-      "domain": "cuevasdelvalle.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-2336": {
@@ -395362,13 +395411,13 @@
     },
     "ES-2398": {
       "name": "Diego del Carpio",
-      "provider": "unknown",
-      "domain": "diegodelcarpio.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-2399": {
@@ -395497,13 +395546,15 @@
     },
     "ES-2409": {
       "name": "Don Álvaro",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "donalvaro.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-241": {
@@ -395553,24 +395604,24 @@
     },
     "ES-2413": {
       "name": "Donjimeno",
-      "provider": "unknown",
-      "domain": "donjimeno.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-2414": {
       "name": "Donvidas",
-      "provider": "unknown",
-      "domain": "donvidas.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-2415": {
@@ -396359,13 +396410,15 @@
     },
     "ES-2477": {
       "name": "El Carrascalejo",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "elcarrascalejo.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-2478": {
@@ -396676,13 +396729,14 @@
     },
     "ES-2502": {
       "name": "El Fresno",
-      "provider": "unknown",
-      "domain": "elfresno.es",
-      "confidence": 15,
+      "provider": "microsoft",
+      "domain": "hotmail.com",
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "ES-2503": {
@@ -396802,13 +396856,13 @@
     },
     "ES-2512": {
       "name": "El Hoyo de Pinares",
-      "provider": "unknown",
-      "domain": "elhoyodepinares.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-2513": {
@@ -396825,13 +396879,13 @@
     },
     "ES-2514": {
       "name": "El Losar del Barco",
-      "provider": "unknown",
-      "domain": "ellosardelbarco.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-2515": {
@@ -396943,13 +396997,13 @@
     },
     "ES-2523": {
       "name": "El Mirón",
-      "provider": "unknown",
-      "domain": "elmiron.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-2524": {
@@ -397106,13 +397160,13 @@
     },
     "ES-2536": {
       "name": "El Parral",
-      "provider": "unknown",
-      "domain": "elparral.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-2537": {
@@ -398696,13 +398750,15 @@
     },
     "ES-2660": {
       "name": "Entrín Bajo",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "entrinbajo.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-2661": {
@@ -399289,35 +399345,41 @@
     },
     "ES-2707": {
       "name": "Esparragalejo",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "esparragalejo.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-2708": {
       "name": "Esparragosa de Lares",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "esparragosadelares.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-2709": {
       "name": "Esparragosa de la Serena",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "esparragosadelaserena.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-271": {
@@ -399494,13 +399556,14 @@
     },
     "ES-2723": {
       "name": "Espinosa de Cerrato",
-      "provider": "unknown",
-      "domain": "espinosadecerrato.dip-palencia.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "espinosadecerrato.es",
+      "confidence": 93,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-2724": {
@@ -399528,13 +399591,14 @@
     },
     "ES-2726": {
       "name": "Espinosa de Villagonzalo",
-      "provider": "unknown",
-      "domain": "espinosadevillagonzalo.dip-palencia.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "espinosadevillagonzalo.es",
+      "confidence": 93,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-2727": {
@@ -399572,13 +399636,15 @@
     },
     "ES-273": {
       "name": "Alconchel",
-      "provider": "unknown",
+      "provider": "microsoft",
       "domain": "alconchel.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-2730": {
@@ -399944,13 +400010,15 @@
     },
     "ES-276": {
       "name": "Alconera",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "alconera.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-2760": {
@@ -400432,13 +400500,15 @@
     },
     "ES-2798": {
       "name": "Feria",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "feria.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-2799": {
@@ -400774,13 +400844,13 @@
     },
     "ES-2825": {
       "name": "Flores de Ávila",
-      "provider": "unknown",
-      "domain": "floresdeavila.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-2826": {
@@ -402307,24 +402377,28 @@
     },
     "ES-2946": {
       "name": "Fuente del Arco",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "fuentedelarco.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-2947": {
       "name": "Fuente del Maestre",
-      "provider": "unknown",
+      "provider": "microsoft",
       "domain": "fuentedelmaestre.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-2948": {
@@ -402390,13 +402464,13 @@
     },
     "ES-2952": {
       "name": "Fuente el Saúz",
-      "provider": "unknown",
-      "domain": "fuenteelsauz.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-2953": {
@@ -402909,13 +402983,13 @@
     },
     "ES-2994": {
       "name": "Fuentes de Año",
-      "provider": "unknown",
-      "domain": "fuentesdeano.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-2995": {
@@ -402966,13 +403040,15 @@
     },
     "ES-2999": {
       "name": "Fuentes de León",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "fuentesdeleon.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-300": {
@@ -403657,13 +403733,13 @@
     },
     "ES-3053": {
       "name": "Gallegos de Sobrinos",
-      "provider": "unknown",
-      "domain": "gallegosdesobrinos.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-3054": {
@@ -403957,13 +404033,15 @@
     },
     "ES-3077": {
       "name": "Garbayuela",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "garbayuela.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-3078": {
@@ -404168,13 +404246,15 @@
     },
     "ES-3093": {
       "name": "Garlitos",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "garlitos.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-3094": {
@@ -404234,13 +404314,14 @@
     },
     "ES-3099": {
       "name": "Garrigàs",
-      "provider": "unknown",
-      "domain": "garrigas.cat",
-      "confidence": 15,
+      "provider": "microsoft",
+      "domain": "ajuntamentdegarrigas.cat",
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "ES-310": {
@@ -405357,13 +405438,13 @@
     },
     "ES-3188": {
       "name": "Grandes y San Martín",
-      "provider": "unknown",
-      "domain": "grandesysanmartin.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-3189": {
@@ -405814,13 +405895,15 @@
     },
     "ES-3224": {
       "name": "Guadiana",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "ayuntamientoguadiana.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-3225": {
@@ -405937,13 +406020,15 @@
     },
     "ES-3234": {
       "name": "Guareña",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "guarena.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-3235": {
@@ -406309,13 +406394,13 @@
     },
     "ES-3263": {
       "name": "Gutierre-Muñoz",
-      "provider": "unknown",
-      "domain": "gutierremunoz.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-3264": {
@@ -406625,13 +406710,15 @@
     },
     "ES-3288": {
       "name": "Helechosa de los Montes",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "helechosadelosmontes.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-3289": {
@@ -406833,13 +406920,13 @@
     },
     "ES-3304": {
       "name": "Hernansancho",
-      "provider": "unknown",
-      "domain": "hernansancho.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-3305": {
@@ -406946,13 +407033,14 @@
     },
     "ES-3313": {
       "name": "Herrera de Valdecañas",
-      "provider": "unknown",
-      "domain": "herreradevaldecanas.dip-palencia.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "herreradevaldecanas.es",
+      "confidence": 93,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-3314": {
@@ -406978,13 +407066,13 @@
     },
     "ES-3316": {
       "name": "Herreros de Suso",
-      "provider": "unknown",
-      "domain": "herrerosdesuso.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-3317": {
@@ -407119,35 +407207,41 @@
     },
     "ES-3327": {
       "name": "Higuera de Llerena",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "higueradellerena.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-3328": {
       "name": "Higuera de Vargas",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "higueradevargas.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-3329": {
       "name": "Higuera de la Serena",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "higueradelaserena.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-333": {
@@ -407175,24 +407269,26 @@
     },
     "ES-3331": {
       "name": "Higuera de las Dueñas",
-      "provider": "unknown",
-      "domain": "higueradelasduenas.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-3332": {
       "name": "Higuera la Real",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "higueralareal.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-3333": {
@@ -407355,13 +407451,15 @@
     },
     "ES-3346": {
       "name": "Hinojosa del Valle",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "hinojosadelvalle.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-3347": {
@@ -407764,13 +407862,15 @@
     },
     "ES-3379": {
       "name": "Hornachos",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "hornachos.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-338": {
@@ -408044,13 +408144,13 @@
     },
     "ES-3400": {
       "name": "Hoyos del Collado",
-      "provider": "unknown",
-      "domain": "hoyosdelcollado.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-3401": {
@@ -408374,13 +408474,13 @@
     },
     "ES-3427": {
       "name": "Hurtumpascual",
-      "provider": "unknown",
-      "domain": "hurtumpascual.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-3428": {
@@ -410289,13 +410389,13 @@
     },
     "ES-3577": {
       "name": "Junciana",
-      "provider": "unknown",
-      "domain": "junciana.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-3578": {
@@ -411354,13 +411454,13 @@
     },
     "ES-3660": {
       "name": "La Carrera",
-      "provider": "unknown",
-      "domain": "lacarrera.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-3661": {
@@ -411423,13 +411523,15 @@
     },
     "ES-3666": {
       "name": "La Codosera",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "lacodosera.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-3667": {
@@ -411481,13 +411583,15 @@
     },
     "ES-3670": {
       "name": "La Coronada",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "lacoronada.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-3671": {
@@ -411780,13 +411884,15 @@
     },
     "ES-3694": {
       "name": "La Garrovilla",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "lagarrovilla.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-3695": {
@@ -411964,13 +412070,15 @@
     },
     "ES-3709": {
       "name": "La Haba",
-      "provider": "unknown",
+      "provider": "microsoft",
       "domain": "lahaba.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-371": {
@@ -412191,13 +412299,15 @@
     },
     "ES-3727": {
       "name": "La Lapa",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "lalapa.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-3728": {
@@ -412553,13 +412663,15 @@
     },
     "ES-3755": {
       "name": "La Nava de Santiago",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "lanavadesantiago.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-3756": {
@@ -413140,13 +413252,14 @@
     },
     "ES-3801": {
       "name": "La Puebla de Valdavia",
-      "provider": "unknown",
-      "domain": "puebladevaldavia.dip-palencia.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "puebladevaldavia.es",
+      "confidence": 93,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-3802": {
@@ -413358,13 +413471,15 @@
     },
     "ES-3819": {
       "name": "La Roca de la Sierra",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "larocadelasierra.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-382": {
@@ -413574,13 +413689,13 @@
     },
     "ES-3836": {
       "name": "La Serrada",
-      "provider": "unknown",
-      "domain": "laserrada.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-3837": {
@@ -414199,13 +414314,14 @@
     },
     "ES-3885": {
       "name": "La Zarza",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "lazarza.es",
-      "confidence": 15,
+      "confidence": 55,
       "flags": [
-        "no_mx",
+        "multiple_mx",
         "no_spf",
-        "provider_unknown"
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-3886": {
@@ -414658,13 +414774,13 @@
     },
     "ES-3921": {
       "name": "Langa",
-      "provider": "unknown",
-      "domain": "langa.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-3922": {
@@ -416914,13 +417030,15 @@
     },
     "ES-4100": {
       "name": "Llera",
-      "provider": "unknown",
+      "provider": "microsoft",
       "domain": "llera.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-4101": {
@@ -417298,13 +417416,15 @@
     },
     "ES-4131": {
       "name": "Lobón",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "lobon.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-4132": {
@@ -417814,13 +417934,13 @@
     },
     "ES-4172": {
       "name": "Los Llanos de Tormes",
-      "provider": "unknown",
-      "domain": "losllanosdetormes.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-4173": {
@@ -419005,13 +419125,15 @@
     },
     "ES-4266": {
       "name": "Magacela",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "magacela.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-4267": {
@@ -419070,13 +419192,15 @@
     },
     "ES-4271": {
       "name": "Maguilla",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "maguilla.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-4272": {
@@ -419294,24 +419418,28 @@
     },
     "ES-429": {
       "name": "Aljucén",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "aljucen.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-4290": {
       "name": "Malcocinado",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "malcocinado.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-4291": {
@@ -419455,13 +419583,15 @@
     },
     "ES-4302": {
       "name": "Malpartida de la Serena",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "malpartidadelaserena.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-4303": {
@@ -419511,13 +419641,13 @@
     },
     "ES-4307": {
       "name": "Mamblas",
-      "provider": "unknown",
-      "domain": "mamblas.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "telefonica.net",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-4308": {
@@ -419613,13 +419743,15 @@
     },
     "ES-4315": {
       "name": "Manchita",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "manchita.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-4316": {
@@ -421369,13 +421501,14 @@
     },
     "ES-4455": {
       "name": "Medellín",
-      "provider": "unknown",
+      "provider": "local-isp",
       "domain": "medellin.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-4456": {
@@ -421451,13 +421584,15 @@
     },
     "ES-4461": {
       "name": "Medina de las Torres",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "medinadelastorres.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-4462": {
@@ -421912,24 +422047,27 @@
     },
     "ES-4498": {
       "name": "Mengabril",
-      "provider": "unknown",
+      "provider": "google",
       "domain": "mengabril.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-4499": {
       "name": "Mengamuñoz",
-      "provider": "unknown",
-      "domain": "mengamunoz.es",
-      "confidence": 15,
+      "provider": "microsoft",
+      "domain": "hotmail.com",
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "ES-450": {
@@ -422093,13 +422231,13 @@
     },
     "ES-4512": {
       "name": "Mesegar de Corneja",
-      "provider": "unknown",
-      "domain": "mesegardecorneja.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-4513": {
@@ -422719,13 +422857,15 @@
     },
     "ES-4562": {
       "name": "Mirandilla",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "mirandilla.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-4563": {
@@ -422777,13 +422917,13 @@
     },
     "ES-4567": {
       "name": "Mirueña de los Infanzones",
-      "provider": "unknown",
-      "domain": "miruenadelosinfanzones.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-4568": {
@@ -423526,13 +423666,15 @@
     },
     "ES-4626": {
       "name": "Monesterio",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "monesterio.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-4627": {
@@ -424313,13 +424455,15 @@
     },
     "ES-4688": {
       "name": "Montemolín",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "montemolin.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-4689": {
@@ -424403,13 +424547,15 @@
     },
     "ES-4695": {
       "name": "Monterrubio de Armuña",
-      "provider": "unknown",
-      "domain": "monterrubiodearmuna.es",
-      "confidence": 15,
+      "provider": "independent",
+      "domain": "monterrubioarmuna.org",
+      "confidence": 93,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-4696": {
@@ -424425,13 +424571,15 @@
     },
     "ES-4697": {
       "name": "Monterrubio de la Serena",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "monterrubiodelaserena.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-4698": {
@@ -424553,13 +424701,13 @@
     },
     "ES-4707": {
       "name": "Montijo",
-      "provider": "unknown",
+      "provider": "microsoft",
       "domain": "montijo.es",
-      "confidence": 15,
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-4708": {
@@ -424587,13 +424735,15 @@
     },
     "ES-471": {
       "name": "Almendral",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "almendral.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-4710": {
@@ -424843,13 +424993,15 @@
     },
     "ES-473": {
       "name": "Almendralejo",
-      "provider": "unknown",
+      "provider": "microsoft",
       "domain": "almendralejo.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-4730": {
@@ -425025,13 +425177,12 @@
     },
     "ES-4744": {
       "name": "Moraleja de Matacabras",
-      "provider": "unknown",
-      "domain": "moralejadematacabras.es",
-      "confidence": 15,
+      "provider": "independent",
+      "domain": "yahoo.es",
+      "confidence": 85,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-4745": {
@@ -426349,13 +426500,13 @@
     },
     "ES-4849": {
       "name": "Muñana",
-      "provider": "unknown",
-      "domain": "munana.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-485": {
@@ -426373,13 +426524,13 @@
     },
     "ES-4850": {
       "name": "Muñico",
-      "provider": "unknown",
-      "domain": "munico.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-4851": {
@@ -426406,13 +426557,13 @@
     },
     "ES-4853": {
       "name": "Muñomer del Peco",
-      "provider": "unknown",
-      "domain": "munomerdelpeco.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-4854": {
@@ -426429,35 +426580,35 @@
     },
     "ES-4855": {
       "name": "Muñopepe",
-      "provider": "unknown",
-      "domain": "munopepe.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-4856": {
       "name": "Muñosancho",
-      "provider": "unknown",
-      "domain": "munosancho.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-4857": {
       "name": "Muñotello",
-      "provider": "unknown",
-      "domain": "munotello.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-4858": {
@@ -426533,13 +426684,13 @@
     },
     "ES-4863": {
       "name": "Mérida",
-      "provider": "unknown",
+      "provider": "local-isp",
       "domain": "merida.es",
-      "confidence": 15,
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-4864": {
@@ -426683,13 +426834,13 @@
     },
     "ES-4875": {
       "name": "Narrillos del Álamo",
-      "provider": "unknown",
-      "domain": "narrillosdelalamo.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-4876": {
@@ -426716,24 +426867,24 @@
     },
     "ES-4878": {
       "name": "Narros de Saldueña",
-      "provider": "unknown",
-      "domain": "narrosdesalduena.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-4879": {
       "name": "Narros del Castillo",
-      "provider": "unknown",
-      "domain": "narrosdelcastillo.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-488": {
@@ -426914,13 +427065,13 @@
     },
     "ES-4893": {
       "name": "Navacepedilla de Corneja",
-      "provider": "unknown",
-      "domain": "navacepedilladecorneja.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-4894": {
@@ -426961,13 +427112,13 @@
     },
     "ES-4897": {
       "name": "Navaescurial",
-      "provider": "unknown",
-      "domain": "navaescurial.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-4898": {
@@ -427051,13 +427202,12 @@
     },
     "ES-4904": {
       "name": "Navalacruz",
-      "provider": "unknown",
-      "domain": "navalacruz.es",
-      "confidence": 15,
+      "provider": "independent",
+      "domain": "yahoo.es",
+      "confidence": 85,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-4905": {
@@ -427211,24 +427361,25 @@
     },
     "ES-4917": {
       "name": "Navalonguilla",
-      "provider": "unknown",
-      "domain": "navalonguilla.es",
-      "confidence": 15,
+      "provider": "microsoft",
+      "domain": "hotmail.com",
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "ES-4918": {
       "name": "Navalosa",
-      "provider": "unknown",
-      "domain": "navalosa.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-4919": {
@@ -427303,13 +427454,15 @@
     },
     "ES-4924": {
       "name": "Navalvillar de Pela",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "navalvillardepela.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-4925": {
@@ -427337,13 +427490,13 @@
     },
     "ES-4927": {
       "name": "Navaquesera",
-      "provider": "unknown",
-      "domain": "navaquesera.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-4928": {
@@ -427461,13 +427614,13 @@
     },
     "ES-4937": {
       "name": "Navarredondilla",
-      "provider": "unknown",
-      "domain": "navarredondilla.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-4938": {
@@ -427673,13 +427826,13 @@
     },
     "ES-4954": {
       "name": "Navatejares",
-      "provider": "unknown",
-      "domain": "navatejares.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-4955": {
@@ -427876,13 +428029,13 @@
     },
     "ES-4970": {
       "name": "Neila de San Miguel",
-      "provider": "unknown",
-      "domain": "neiladesanmiguel.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputaciondeavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-4971": {
@@ -428106,13 +428259,15 @@
     },
     "ES-4989": {
       "name": "Nogales",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "nogales.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-499": {
@@ -429094,7 +429249,8 @@
       "flags": [
         "spf_softfail",
         "mx_spf_match",
-        "provider_classified"
+        "provider_classified",
+        "smtp_suggests:microsoft"
       ]
     },
     "ES-5067": {
@@ -429214,13 +429370,15 @@
     },
     "ES-5076": {
       "name": "Oliva de Mérida",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "olivademerida.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-5077": {
@@ -429236,13 +429394,15 @@
     },
     "ES-5078": {
       "name": "Oliva de la Frontera",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "olivadelafrontera.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-5079": {
@@ -429932,13 +430092,13 @@
     },
     "ES-5132": {
       "name": "Orbita",
-      "provider": "unknown",
-      "domain": "orbita.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-5133": {
@@ -430074,24 +430234,28 @@
     },
     "ES-5143": {
       "name": "Orellana de la Sierra",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "orellanadelasierra.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-5144": {
       "name": "Orellana la Vieja",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "orellanalavieja.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-5145": {
@@ -431019,13 +431183,14 @@
     },
     "ES-5219": {
       "name": "Pajares de Adaja",
-      "provider": "unknown",
-      "domain": "pajaresdeadaja.es",
-      "confidence": 15,
+      "provider": "microsoft",
+      "domain": "pajaresdeadaja.com",
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "ES-522": {
@@ -431101,13 +431266,12 @@
     },
     "ES-5225": {
       "name": "Palacios de Goda",
-      "provider": "unknown",
-      "domain": "palaciosdegoda.es",
-      "confidence": 15,
+      "provider": "independent",
+      "domain": "yahoo.es",
+      "confidence": 85,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-5226": {
@@ -431764,13 +431928,14 @@
     },
     "ES-5278": {
       "name": "Papatrigo",
-      "provider": "unknown",
-      "domain": "papatrigo.es",
-      "confidence": 15,
+      "provider": "microsoft",
+      "domain": "hotmail.com",
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "ES-5279": {
@@ -432150,13 +432315,14 @@
     },
     "ES-5308": {
       "name": "Pascualcobo",
-      "provider": "unknown",
-      "domain": "pascualcobo.es",
-      "confidence": 15,
+      "provider": "microsoft",
+      "domain": "hotmail.com",
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "ES-5309": {
@@ -432614,13 +432780,13 @@
     },
     "ES-5344": {
       "name": "Pedro-Rodríguez",
-      "provider": "unknown",
-      "domain": "pedrorodriguez.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-5345": {
@@ -433111,13 +433277,15 @@
     },
     "ES-5383": {
       "name": "Peraleda del Zaucejo",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "peraledadelzaucejo.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-5384": {
@@ -433665,24 +433833,26 @@
     },
     "ES-5427": {
       "name": "Peñalba de Ávila",
-      "provider": "unknown",
-      "domain": "penalbadeavila.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-5428": {
       "name": "Peñalsordo",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "penalsordo.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-5429": {
@@ -434070,13 +434240,13 @@
     },
     "ES-546": {
       "name": "Amavida",
-      "provider": "unknown",
-      "domain": "amavida.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-5460": {
@@ -435632,13 +435802,13 @@
     },
     "ES-5582": {
       "name": "Poveda",
-      "provider": "unknown",
-      "domain": "poveda.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-5583": {
@@ -435768,13 +435938,13 @@
     },
     "ES-5593": {
       "name": "Pozanco",
-      "provider": "unknown",
-      "domain": "pozanco.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-5594": {
@@ -436236,13 +436406,13 @@
     },
     "ES-5630": {
       "name": "Pradosegar",
-      "provider": "unknown",
-      "domain": "pradosegar.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-5631": {
@@ -436547,13 +436717,15 @@
     },
     "ES-5655": {
       "name": "Puebla de Alcocer",
-      "provider": "unknown",
+      "provider": "microsoft",
       "domain": "puebladealcocer.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-5656": {
@@ -436664,13 +436836,15 @@
     },
     "ES-5664": {
       "name": "Puebla de Obando",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "puebladeobando.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-5665": {
@@ -436721,13 +436895,15 @@
     },
     "ES-5669": {
       "name": "Puebla de Sancho Pérez",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "puebladesanchoperez.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-567": {
@@ -436781,13 +436957,15 @@
     },
     "ES-5673": {
       "name": "Puebla de la Reina",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "puebladelareina.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-5674": {
@@ -436803,24 +436981,28 @@
     },
     "ES-5675": {
       "name": "Puebla del Maestre",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "puebladelmaestre.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-5676": {
       "name": "Puebla del Prior",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "puebladelprior.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-5677": {
@@ -437926,13 +438108,13 @@
     },
     "ES-5763": {
       "name": "Rasueros",
-      "provider": "unknown",
-      "domain": "rasueros.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-5764": {
@@ -438165,13 +438347,15 @@
     },
     "ES-5782": {
       "name": "Reina",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "reinaturdula.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-5783": {
@@ -438280,13 +438464,15 @@
     },
     "ES-5791": {
       "name": "Rena",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "rena.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-5792": {
@@ -438431,13 +438617,15 @@
     },
     "ES-5803": {
       "name": "Retamal de Llerena",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "retamaldellerena.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-5804": {
@@ -438558,13 +438746,14 @@
     },
     "ES-5813": {
       "name": "Revenga de Campos",
-      "provider": "unknown",
-      "domain": "revengadecampos.dip-palencia.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "revengadecampos.es",
+      "confidence": 93,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-5814": {
@@ -438872,13 +439061,14 @@
     },
     "ES-5839": {
       "name": "Ribas de Campos",
-      "provider": "unknown",
-      "domain": "ribasdecampos.dip-palencia.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "ribasdecampos.es",
+      "confidence": 93,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-584": {
@@ -439017,13 +439207,15 @@
     },
     "ES-5850": {
       "name": "Ribera del Fresno",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "riberadelfresno.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-5851": {
@@ -439211,13 +439403,14 @@
     },
     "ES-5866": {
       "name": "Riocabado",
-      "provider": "unknown",
-      "domain": "riocabado.es",
-      "confidence": 15,
+      "provider": "microsoft",
+      "domain": "hotmail.com",
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "ES-5867": {
@@ -439245,13 +439438,13 @@
     },
     "ES-5869": {
       "name": "Riofrío",
-      "provider": "unknown",
-      "domain": "riofrio.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-587": {
@@ -441535,13 +441728,13 @@
     },
     "ES-6049": {
       "name": "Salobral",
-      "provider": "unknown",
-      "domain": "salobral.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-605": {
@@ -441685,13 +441878,15 @@
     },
     "ES-6060": {
       "name": "Salvaleón",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "salvaleon.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-6061": {
@@ -441914,13 +442109,14 @@
     },
     "ES-6079": {
       "name": "San Agustín del Guadalix",
-      "provider": "unknown",
-      "domain": "sanagustindelguadalix.net",
-      "confidence": 15,
+      "provider": "independent",
+      "domain": "aytosag.es",
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-608": {
@@ -442035,13 +442231,13 @@
     },
     "ES-6089": {
       "name": "San Bartolomé de Béjar",
-      "provider": "unknown",
-      "domain": "sanbartolomedebejar.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-609": {
@@ -442068,13 +442264,13 @@
     },
     "ES-6091": {
       "name": "San Bartolomé de Pinares",
-      "provider": "unknown",
-      "domain": "sanbartolomedepinares.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "aytosanbartolomedepinares.es",
+      "confidence": 88,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-6092": {
@@ -442365,13 +442561,12 @@
     },
     "ES-6115": {
       "name": "San Esteban de Zapardiel",
-      "provider": "unknown",
-      "domain": "sanestebandezapardiel.es",
-      "confidence": 15,
+      "provider": "independent",
+      "domain": "yahoo.es",
+      "confidence": 85,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-6116": {
@@ -442387,13 +442582,13 @@
     },
     "ES-6117": {
       "name": "San Esteban de los Patos",
-      "provider": "unknown",
-      "domain": "sanestebandelospatos.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-6118": {
@@ -442626,13 +442821,13 @@
     },
     "ES-6136": {
       "name": "San Juan del Molinillo",
-      "provider": "unknown",
-      "domain": "sanjuandelmolinillo.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-6137": {
@@ -442648,13 +442843,14 @@
     },
     "ES-6138": {
       "name": "San Juan del Olmo",
-      "provider": "unknown",
-      "domain": "sanjuandelolmo.es",
-      "confidence": 15,
+      "provider": "microsoft",
+      "domain": "hotmail.com",
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "ES-6139": {
@@ -442751,13 +442947,13 @@
     },
     "ES-6146": {
       "name": "San Lorenzo de Tormes",
-      "provider": "unknown",
-      "domain": "sanlorenzodetormes.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-6147": {
@@ -442934,13 +443130,13 @@
     },
     "ES-6160": {
       "name": "San Martín de la Vega del Alberche",
-      "provider": "unknown",
-      "domain": "sanmartindelavegadelalberche.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-6161": {
@@ -443071,13 +443267,13 @@
     },
     "ES-6171": {
       "name": "San Miguel de Corneja",
-      "provider": "unknown",
-      "domain": "sanmigueldecorneja.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-6172": {
@@ -443093,13 +443289,14 @@
     },
     "ES-6173": {
       "name": "San Miguel de Serrezuela",
-      "provider": "unknown",
-      "domain": "sanmigueldeserrezuela.es",
-      "confidence": 15,
+      "provider": "microsoft",
+      "domain": "hotmail.com",
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "ES-6174": {
@@ -443328,13 +443525,13 @@
     },
     "ES-6191": {
       "name": "San Pascual",
-      "provider": "unknown",
-      "domain": "sanpascual.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-6192": {
@@ -443415,13 +443612,15 @@
     },
     "ES-6199": {
       "name": "San Pedro de Mérida",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "sanpedrodemerida.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-620": {
@@ -443738,13 +443937,15 @@
     },
     "ES-6224": {
       "name": "San Vicente de Alcántara",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "sanvicentedealcantara.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-6225": {
@@ -443962,13 +444163,15 @@
     },
     "ES-6242": {
       "name": "Sancti-Spíritus",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "sancti-spiritus.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-6243": {
@@ -445382,13 +445585,15 @@
     },
     "ES-6354": {
       "name": "Santa Amalia",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "santaamalia.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-6355": {
@@ -446652,13 +446857,13 @@
     },
     "ES-6454": {
       "name": "Santa María del Arroyo",
-      "provider": "unknown",
-      "domain": "santamariadelarroyo.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-6455": {
@@ -446697,13 +446902,13 @@
     },
     "ES-6458": {
       "name": "Santa María del Cubillo",
-      "provider": "unknown",
-      "domain": "santamariadelcubillo.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "pueblos.net",
+      "confidence": 88,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-6459": {
@@ -447463,13 +447668,14 @@
     },
     "ES-6519": {
       "name": "Santo Domingo de las Posadas",
-      "provider": "unknown",
-      "domain": "santodomingodelasposadas.es",
-      "confidence": 15,
+      "provider": "microsoft",
+      "domain": "hotmail.com",
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "ES-652": {
@@ -448190,13 +448396,15 @@
     },
     "ES-6576": {
       "name": "Segura de León",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "seguradeleon.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-6577": {
@@ -449217,24 +449425,26 @@
     },
     "ES-6656": {
       "name": "Sinlabajos",
-      "provider": "unknown",
-      "domain": "sinlabajos.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-6657": {
       "name": "Siruela",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "siruela.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-6658": {
@@ -449351,13 +449561,13 @@
     },
     "ES-6667": {
       "name": "Sobrado",
-      "provider": "unknown",
+      "provider": "google",
       "domain": "sobrado.es",
-      "confidence": 15,
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-6668": {
@@ -449452,24 +449662,26 @@
     },
     "ES-6675": {
       "name": "Solana de Rioalmar",
-      "provider": "unknown",
-      "domain": "solanaderioalmar.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-6676": {
       "name": "Solana de los Barros",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "solanadelosbarros.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-6677": {
@@ -450034,13 +450246,13 @@
     },
     "ES-6720": {
       "name": "Sotalbo",
-      "provider": "unknown",
-      "domain": "sotalbo.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-6721": {
@@ -450798,13 +451010,15 @@
     },
     "ES-6781": {
       "name": "Talavera la Real",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "talaveralareal.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-6782": {
@@ -450950,13 +451164,15 @@
     },
     "ES-6793": {
       "name": "Tamurejo",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "tamurejo.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-6794": {
@@ -451797,13 +452013,13 @@
     },
     "ES-686": {
       "name": "Arevalillo",
-      "provider": "unknown",
-      "domain": "arevalillo.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-6860": {
@@ -452013,13 +452229,13 @@
     },
     "ES-6877": {
       "name": "Tiñosillos",
-      "provider": "unknown",
-      "domain": "tinosillos.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-6878": {
@@ -452105,13 +452321,13 @@
     },
     "ES-6884": {
       "name": "Tolbaños",
-      "provider": "unknown",
-      "domain": "tolbanos.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-6885": {
@@ -452539,13 +452755,13 @@
     },
     "ES-6918": {
       "name": "Tormellas",
-      "provider": "unknown",
-      "domain": "tormellas.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-6919": {
@@ -453704,13 +453920,15 @@
     },
     "ES-7009": {
       "name": "Torremayor",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "torremayor.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-701": {
@@ -453726,13 +453944,15 @@
     },
     "ES-7010": {
       "name": "Torremejía",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "torremejia.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-7011": {
@@ -454719,13 +454939,15 @@
     },
     "ES-7088": {
       "name": "Trasierra",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "trasierra.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-7089": {
@@ -455080,13 +455302,15 @@
     },
     "ES-7117": {
       "name": "Trujillanos",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "trujillanos.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-7118": {
@@ -455379,24 +455603,27 @@
     },
     "ES-7140": {
       "name": "Táliga",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "taliga.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-7141": {
       "name": "Támara de Campos",
-      "provider": "unknown",
-      "domain": "tamaradecampos.dip-palencia.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "tamaradecampos.es",
+      "confidence": 93,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-7142": {
@@ -455807,13 +456034,13 @@
     },
     "ES-7174": {
       "name": "Umbrías",
-      "provider": "unknown",
-      "domain": "umbrias.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-7175": {
@@ -456168,13 +456395,15 @@
     },
     "ES-7202": {
       "name": "Usagre",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "usagre.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-7203": {
@@ -456361,13 +456590,14 @@
     },
     "ES-7218": {
       "name": "Vadillo de la Sierra",
-      "provider": "unknown",
-      "domain": "vadillodelasierra.es",
-      "confidence": 15,
+      "provider": "microsoft",
+      "domain": "outlook.com",
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "ES-7219": {
@@ -456661,13 +456891,15 @@
     },
     "ES-7241": {
       "name": "Valdecaballeros",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "valdecaballeros.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-7242": {
@@ -456880,13 +457112,15 @@
     },
     "ES-7259": {
       "name": "Valdelacalzada",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "valdelacalzada.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-726": {
@@ -457590,13 +457824,15 @@
     },
     "ES-7315": {
       "name": "Valdetorres",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "valdetorres.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-7316": {
@@ -457832,24 +458068,28 @@
     },
     "ES-7334": {
       "name": "Valencia del Mombuey",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "valenciadelmombuey.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-7335": {
       "name": "Valencia del Ventoso",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "valenciadelventoso.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-7336": {
@@ -458304,13 +458544,15 @@
     },
     "ES-7371": {
       "name": "Valle de Matamoros",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "valledematamoros.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-7372": {
@@ -458338,13 +458580,15 @@
     },
     "ES-7374": {
       "name": "Valle de Santa Ana",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "valledesantaana.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-7375": {
@@ -458483,13 +458727,15 @@
     },
     "ES-7386": {
       "name": "Valle de la Serena",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "valledelaserena.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-7387": {
@@ -459056,13 +459302,15 @@
     },
     "ES-7431": {
       "name": "Valverde de Burguillos",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "valverdedeburguillos.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-7432": {
@@ -459090,35 +459338,41 @@
     },
     "ES-7434": {
       "name": "Valverde de Leganés",
-      "provider": "unknown",
+      "provider": "microsoft",
       "domain": "valverdedeleganes.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-7435": {
       "name": "Valverde de Llerena",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "valverdedellerena.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-7436": {
       "name": "Valverde de Mérida",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "valverdedemerida.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-7437": {
@@ -459388,13 +459642,13 @@
     },
     "ES-7458": {
       "name": "Vega de Santa María",
-      "provider": "unknown",
-      "domain": "vegadesantamaria.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputaciondeavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-7459": {
@@ -459644,13 +459898,13 @@
     },
     "ES-7478": {
       "name": "Velayos",
-      "provider": "unknown",
-      "domain": "velayos.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-7479": {
@@ -459925,13 +460179,15 @@
     },
     "ES-750": {
       "name": "Arroyo de San Serván",
-      "provider": "unknown",
+      "provider": "microsoft",
       "domain": "arroyodesanservan.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-7500": {
@@ -461762,13 +462018,12 @@
     },
     "ES-7645": {
       "name": "Villaflor",
-      "provider": "unknown",
-      "domain": "villaflor.es",
-      "confidence": 15,
+      "provider": "independent",
+      "domain": "yahoo.es",
+      "confidence": 85,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-7646": {
@@ -461864,24 +462119,26 @@
     },
     "ES-7653": {
       "name": "Villafranca de la Sierra",
-      "provider": "unknown",
-      "domain": "villafrancadelasierra.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-7654": {
       "name": "Villafranca de los Barros",
-      "provider": "unknown",
+      "provider": "microsoft",
       "domain": "villafrancadelosbarros.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-7655": {
@@ -462011,13 +462268,15 @@
     },
     "ES-7665": {
       "name": "Villagarcía de la Torre",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "villagarciadelatorre.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-7666": {
@@ -462057,13 +462316,15 @@
     },
     "ES-7669": {
       "name": "Villagonzalo",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "villagonzalo.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-767": {
@@ -462347,13 +462608,15 @@
     },
     "ES-7691": {
       "name": "Villalba de los Barros",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "villalbadelosbarros.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-7692": {
@@ -462471,13 +462734,14 @@
     },
     "ES-7701": {
       "name": "Villalcázar de Sirga",
-      "provider": "unknown",
-      "domain": "villalcazardesirga.dip-palencia.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "villalcazardesirga.es",
+      "confidence": 93,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-7702": {
@@ -462852,13 +463116,14 @@
     },
     "ES-7731": {
       "name": "Villamartín de Campos",
-      "provider": "unknown",
-      "domain": "villamartindecampos.dip-palencia.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "villamartindecampos.es",
+      "confidence": 93,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-7732": {
@@ -463221,13 +463486,14 @@
     },
     "ES-7760": {
       "name": "Villamuera de la Cueza",
-      "provider": "unknown",
-      "domain": "villamueradelacueza.dip-palencia.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "villamueradelacueza.es",
+      "confidence": 93,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-7761": {
@@ -463509,13 +463775,13 @@
     },
     "ES-7783": {
       "name": "Villanueva de Gómez",
-      "provider": "unknown",
-      "domain": "villanuevadegomez.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-7784": {
@@ -463872,24 +464138,24 @@
     },
     "ES-7812": {
       "name": "Villanueva de Ávila",
-      "provider": "unknown",
-      "domain": "villanuevadeavila.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-7813": {
       "name": "Villanueva del Aceral",
-      "provider": "unknown",
-      "domain": "villanuevadelaceral.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-7814": {
@@ -463918,13 +464184,14 @@
     },
     "ES-7816": {
       "name": "Villanueva del Campillo",
-      "provider": "unknown",
-      "domain": "villanuevadelcampillo.es",
-      "confidence": 15,
+      "provider": "microsoft",
+      "domain": "hotmail.com",
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "ES-7817": {
@@ -463952,13 +464219,15 @@
     },
     "ES-7819": {
       "name": "Villanueva del Fresno",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "villanuevadelfresno.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-782": {
@@ -464065,13 +464334,14 @@
     },
     "ES-7828": {
       "name": "Villanuño de Valdavia",
-      "provider": "unknown",
-      "domain": "villanunodevaldavia.dip-palencia.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "villanunodevaldavia.es",
+      "confidence": 93,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-7829": {
@@ -464246,13 +464516,13 @@
     },
     "ES-7842": {
       "name": "Villar de Corneja",
-      "provider": "unknown",
-      "domain": "villardecorneja.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "diputacionavila.es",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-7843": {
@@ -464327,13 +464597,15 @@
     },
     "ES-7849": {
       "name": "Villar de Rena",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "villarderena.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-785": {
@@ -464533,13 +464805,15 @@
     },
     "ES-7865": {
       "name": "Villar del Rey",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "villardelrey.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-7866": {
@@ -465184,13 +465458,15 @@
     },
     "ES-7916": {
       "name": "Villarta de los Montes",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "villartadelosmontes.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-7917": {
@@ -465880,13 +466156,13 @@
     },
     "ES-7971": {
       "name": "Villavieja de Yeltes",
-      "provider": "unknown",
-      "domain": "villaviejadeyeltes.es",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "telefonica.net",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-7972": {
@@ -465981,13 +466257,15 @@
     },
     "ES-798": {
       "name": "Atalaya",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "atalaya.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-7980": {
@@ -466040,13 +466318,14 @@
     },
     "ES-7984": {
       "name": "Villerías de Campos",
-      "provider": "unknown",
-      "domain": "villeriasdecampos.dip-palencia.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "villeriasdecampos.es",
+      "confidence": 93,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-7985": {
@@ -466156,13 +466435,14 @@
     },
     "ES-7993": {
       "name": "Villota del Páramo",
-      "provider": "unknown",
-      "domain": "villotadelparamo.dip-palencia.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "villotadelparamo.es",
+      "confidence": 93,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-7994": {
@@ -467440,13 +467720,15 @@
     },
     "ES-8094": {
       "name": "Zahínos",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "zahinos.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-8095": {
@@ -467462,13 +467744,15 @@
     },
     "ES-8096": {
       "name": "Zalamea de la Serena",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "zalameadelaserena.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-8097": {
@@ -467612,13 +467896,13 @@
     },
     "ES-8108": {
       "name": "Zapardiel de la Cañada",
-      "provider": "unknown",
-      "domain": "zapardieldelacanada.es",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-8109": {
@@ -467727,13 +468011,15 @@
     },
     "ES-8117": {
       "name": "Zarza Capilla",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "zarza-capilla.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-8118": {
@@ -469896,13 +470182,13 @@
     },
     "ES-848": {
       "name": "Azuaga",
-      "provider": "unknown",
+      "provider": "local-isp",
       "domain": "azuaga.es",
-      "confidence": 15,
+      "confidence": 88,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-849": {
@@ -470850,13 +471136,15 @@
     },
     "ES-931": {
       "name": "Barcarrota",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "barcarrota.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-932": {
@@ -471142,13 +471430,12 @@
     },
     "ES-956": {
       "name": "Barromán",
-      "provider": "unknown",
-      "domain": "barroman.es",
-      "confidence": 15,
+      "provider": "independent",
+      "domain": "yahoo.es",
+      "confidence": 85,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "ES-957": {
@@ -471344,13 +471631,15 @@
     },
     "ES-974": {
       "name": "Baterno",
-      "provider": "unknown",
+      "provider": "independent",
       "domain": "baterno.es",
-      "confidence": 15,
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "ES-975": {
@@ -478448,13 +478737,13 @@
     },
     "FR-08105": {
       "name": "Charleville-Mézières",
-      "provider": "unknown",
-      "domain": "charleville-mezieres.fr",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "mairie-charlevillemezieres.fr",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "FR-09": {
@@ -486544,13 +486833,13 @@
     },
     "GE-038": {
       "name": "Lanchkhuti Municipality",
-      "provider": "unknown",
-      "domain": "lanchkhuti.gov.ge",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "GE-039": {
@@ -491948,13 +492237,13 @@
     },
     "GR-011": {
       "name": "Agios Nikolaos",
-      "provider": "independent",
-      "domain": "dimosagn.gr",
-      "confidence": 90,
+      "provider": "unknown",
+      "domain": "agiosnikolaos.gr",
+      "confidence": 15,
       "flags": [
-        "spf_strict",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "GR-012": {
@@ -494197,13 +494486,14 @@
     },
     "GR-206": {
       "name": "Neapoli-Sykies",
-      "provider": "unknown",
-      "domain": "dimosneapolis-sykeon.gr",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "ddt.gov.gr",
+      "confidence": 93,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "GR-207": {
@@ -526971,13 +527261,13 @@
     },
     "KR-010": {
       "name": "Buk District",
-      "provider": "unknown",
-      "domain": "buk.daegu.kr",
-      "confidence": 15,
+      "provider": "independent",
+      "domain": "korea.kr",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "KR-011": {
@@ -527673,13 +527963,13 @@
     },
     "KR-074": {
       "name": "Gyeryong",
-      "provider": "unknown",
-      "domain": "gyeryong.go.kr",
-      "confidence": 15,
+      "provider": "independent",
+      "domain": "korea.kr",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "KR-075": {
@@ -527781,13 +528071,13 @@
     },
     "KR-084": {
       "name": "Hongcheon County",
-      "provider": "unknown",
-      "domain": "hongcheon.go.kr",
-      "confidence": 15,
+      "provider": "independent",
+      "domain": "korea.kr",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "KR-085": {
@@ -533226,7 +533516,8 @@
         "spf_softfail",
         "independent_mx_with_cloud_spf",
         "multi_provider_spf:aws+microsoft",
-        "provider_classified"
+        "provider_classified",
+        "smtp_suggests:microsoft"
       ]
     },
     "LU-0605": {
@@ -556349,7 +556640,8 @@
       "flags": [
         "spf_strict",
         "mx_spf_match",
-        "provider_classified"
+        "provider_classified",
+        "smtp_suggests:microsoft"
       ]
     },
     "MX-044": {
@@ -556983,7 +557275,7 @@
     },
     "MX-099": {
       "name": "Amecameca Municipality",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "amecameca.gob.mx",
       "confidence": 80,
       "flags": [
@@ -560082,13 +560374,14 @@
     },
     "MX-1245": {
       "name": "Puruándiro Municipality",
-      "provider": "google",
-      "domain": "puruandiro.gob.mx",
-      "confidence": 88,
+      "provider": "unknown",
+      "domain": "",
+      "confidence": 0,
       "flags": [
-        "spf_softfail",
-        "mx_spf_match",
-        "provider_classified"
+        "no_domain",
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "MX-1246": {
@@ -572214,7 +572507,7 @@
     },
     "MX-2185": {
       "name": "Tlaltenango Municipality",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "tlaltenango.mx",
       "confidence": 90,
       "flags": [
@@ -583070,13 +583363,13 @@
     },
     "MX-876": {
       "name": "La Independencia Municipality",
-      "provider": "local-isp",
+      "provider": "unknown",
       "domain": "laindependencia.gob.mx",
-      "confidence": 78,
+      "confidence": 15,
       "flags": [
-        "spf_softfail",
-        "independent_mx_with_cloud_spf",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "MX-877": {
@@ -583488,10 +583781,10 @@
       "name": "León Municipality",
       "provider": "google",
       "domain": "leon.gob.mx",
-      "confidence": 95,
+      "confidence": 93,
       "flags": [
         "multiple_mx",
-        "spf_strict",
+        "spf_softfail",
         "mx_spf_match",
         "provider_classified"
       ]
@@ -583949,9 +584242,8 @@
       "name": "Maltrata",
       "provider": "independent",
       "domain": "maltrata.gob.mx",
-      "confidence": 93,
+      "confidence": 88,
       "flags": [
-        "multiple_mx",
         "spf_softfail",
         "mx_spf_match",
         "provider_classified"
@@ -620468,12 +620760,14 @@
     },
     "PE-153": {
       "name": "Belén District",
-      "provider": "zoho",
-      "domain": "belen.pe",
-      "confidence": 85,
+      "provider": "unknown",
+      "domain": "",
+      "confidence": 0,
       "flags": [
-        "mx_spf_match",
-        "provider_classified"
+        "no_domain",
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "PE-1530": {
@@ -620596,12 +620890,14 @@
     },
     "PE-154": {
       "name": "Belén District",
-      "provider": "zoho",
-      "domain": "belen.pe",
-      "confidence": 85,
+      "provider": "unknown",
+      "domain": "",
+      "confidence": 0,
       "flags": [
-        "mx_spf_match",
-        "provider_classified"
+        "no_domain",
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "PE-1540": {
@@ -626502,24 +626798,26 @@
     },
     "PE-332": {
       "name": "Chilca District",
-      "provider": "independent",
-      "domain": "chilca.pe",
-      "confidence": 88,
+      "provider": "unknown",
+      "domain": "",
+      "confidence": 0,
       "flags": [
-        "spf_softfail",
-        "mx_spf_match",
-        "provider_classified"
+        "no_domain",
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "PE-333": {
       "name": "Chilca District",
-      "provider": "independent",
-      "domain": "chilca.pe",
-      "confidence": 88,
+      "provider": "unknown",
+      "domain": "",
+      "confidence": 0,
       "flags": [
-        "spf_softfail",
-        "mx_spf_match",
-        "provider_classified"
+        "no_domain",
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "PE-334": {
@@ -634294,14 +634592,14 @@
     },
     "PE-990": {
       "name": "Moche District",
-      "provider": "independent",
-      "domain": "moche.pe",
-      "confidence": 93,
+      "provider": "unknown",
+      "domain": "",
+      "confidence": 0,
       "flags": [
-        "multiple_mx",
-        "spf_softfail",
-        "mx_spf_match",
-        "provider_classified"
+        "no_domain",
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "PE-991": {
@@ -635858,14 +636156,15 @@
     },
     "PH-010": {
       "name": "Aguinaldo",
-      "provider": "independent",
+      "provider": "google",
       "domain": "aguinaldo.ph",
       "confidence": 93,
       "flags": [
         "multiple_mx",
         "spf_softfail",
         "mx_spf_match",
-        "provider_classified"
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "PH-011": {
@@ -637069,13 +637368,13 @@
     },
     "PH-1014": {
       "name": "Pili",
-      "provider": "google",
-      "domain": "gmail.com",
-      "confidence": 90,
+      "provider": "unknown",
+      "domain": "pili.gov.ph",
+      "confidence": 15,
       "flags": [
-        "multiple_mx",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "PH-1015": {
@@ -640726,13 +641025,13 @@
     },
     "PH-1303": {
       "name": "Sipalay",
-      "provider": "unknown",
-      "domain": "sipalaycity.gov.ph",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "PH-1304": {
@@ -643417,7 +643716,7 @@
     },
     "PH-184": {
       "name": "Bayombong",
-      "provider": "independent",
+      "provider": "local-isp",
       "domain": "nuevavizcaya.gov.ph",
       "confidence": 90,
       "flags": [
@@ -645135,13 +645434,13 @@
     },
     "PH-335": {
       "name": "Cateel",
-      "provider": "google",
-      "domain": "gmail.com",
-      "confidence": 90,
+      "provider": "unknown",
+      "domain": "cateel.gov.ph",
+      "confidence": 15,
       "flags": [
-        "multiple_mx",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "PH-336": {
@@ -649161,13 +649460,13 @@
     },
     "PH-689": {
       "name": "Liloy",
-      "provider": "unknown",
-      "domain": "liloy.gov.ph",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "PH-690": {
@@ -652545,13 +652844,13 @@
     },
     "PH-985": {
       "name": "Passi",
-      "provider": "google",
-      "domain": "gmail.com",
-      "confidence": 90,
+      "provider": "unknown",
+      "domain": "passicity.gov.ph",
+      "confidence": 15,
       "flags": [
-        "multiple_mx",
-        "mx_spf_match",
-        "provider_classified"
+        "no_mx",
+        "no_spf",
+        "provider_unknown"
       ]
     },
     "PH-986": {
@@ -653066,13 +653365,14 @@
     },
     "PL-0028": {
       "name": "Powiat Świdnicki",
-      "provider": "unknown",
-      "domain": "swidnica.pl",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "swidnicki.pl",
+      "confidence": 93,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "PL-0029": {
@@ -660071,13 +660371,14 @@
     },
     "PT-0246": {
       "name": "Sines",
-      "provider": "unknown",
-      "domain": "sines.pt",
-      "confidence": 15,
+      "provider": "microsoft",
+      "domain": "mun-sines.pt",
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "PT-0247": {
@@ -660286,13 +660587,14 @@
     },
     "PT-0264": {
       "name": "Peso da Régua",
-      "provider": "unknown",
-      "domain": "cm-pesoregua.pt",
-      "confidence": 15,
+      "provider": "microsoft",
+      "domain": "cmpr.pt",
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "autodiscover_confirms"
       ]
     },
     "PT-0265": {
@@ -665058,13 +665360,15 @@
     },
     "RS-036": {
       "name": "Ferizaj Municipality",
-      "provider": "unknown",
-      "domain": "ferizaj.rks-gov.net",
-      "confidence": 15,
+      "provider": "microsoft",
+      "domain": "rks-gov.net",
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "RS-038": {
@@ -667512,13 +667816,13 @@
     },
     "RU-081": {
       "name": "Ulyanovsk Oblast",
-      "provider": "unknown",
-      "domain": "ulgov.gosuslugi.ru",
-      "confidence": 15,
+      "provider": "independent",
+      "domain": "ulgov.ru",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "RU-082": {
@@ -704178,13 +704482,12 @@
     },
     "UA-009": {
       "name": "Berezivka Raion",
-      "provider": "unknown",
-      "domain": "berezivka-rda.od.gov.ua",
-      "confidence": 15,
+      "provider": "independent",
+      "domain": "berezivka.odessa.gov.ua",
+      "confidence": 50,
       "flags": [
-        "no_mx",
         "no_spf",
-        "provider_unknown"
+        "provider_classified"
       ]
     },
     "UA-010": {
@@ -704212,13 +704515,14 @@
     },
     "UA-012": {
       "name": "Bilhorod-Dnistrovskyi Raion",
-      "provider": "unknown",
-      "domain": "bd-rda.od.gov.ua",
-      "confidence": 15,
+      "provider": "independent",
+      "domain": "od.gov.ua",
+      "confidence": 93,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "UA-014": {
@@ -704258,13 +704562,14 @@
     },
     "UA-017": {
       "name": "Bolhrad Raion",
-      "provider": "unknown",
-      "domain": "bolgrad-rda.od.gov.ua",
-      "confidence": 15,
+      "provider": "independent",
+      "domain": "od.gov.ua",
+      "confidence": 93,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "UA-018": {
@@ -704594,13 +704899,14 @@
     },
     "UA-046": {
       "name": "Izmail Raion",
-      "provider": "unknown",
-      "domain": "izmail-rda.od.gov.ua",
-      "confidence": 15,
+      "provider": "independent",
+      "domain": "od.gov.ua",
+      "confidence": 93,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "UA-047": {
@@ -705179,13 +705485,14 @@
     },
     "UA-096": {
       "name": "Odesa Raion",
-      "provider": "unknown",
-      "domain": "odrda.od.gov.ua",
-      "confidence": 15,
+      "provider": "independent",
+      "domain": "od.gov.ua",
+      "confidence": 93,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "UA-097": {
@@ -705365,13 +705672,14 @@
     },
     "UA-113": {
       "name": "Rozdilna Raion",
-      "provider": "unknown",
-      "domain": "rozdilna-rda.od.gov.ua",
-      "confidence": 15,
+      "provider": "independent",
+      "domain": "od.gov.ua",
+      "confidence": 93,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_softfail",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "UA-114": {
@@ -711140,13 +711448,13 @@
     },
     "VE-286": {
       "name": "Municipio Sucre",
-      "provider": "unknown",
-      "domain": "alcaldiamunicipiosucre.gov.ve",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "VE-287": {
@@ -711782,13 +712090,13 @@
     },
     "VE-342": {
       "name": "Sucre",
-      "provider": "unknown",
-      "domain": "alcaldiamunicipiosucre.gov.ve",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "VE-343": {
@@ -712151,13 +712459,12 @@
     },
     "VN-023": {
       "name": "Thanh Hóa",
-      "provider": "unknown",
-      "domain": "en-us.thanhhoa.gov.vn",
-      "confidence": 15,
+      "provider": "independent",
+      "domain": "thanhhoa.gov.vn",
+      "confidence": 85,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "VN-024": {
@@ -712190,8 +712497,7 @@
       "flags": [
         "spf_softfail",
         "mx_spf_match",
-        "provider_classified",
-        "smtp_suggests:microsoft"
+        "provider_classified"
       ]
     },
     "VN-027": {
@@ -712458,13 +712764,15 @@
     },
     "XK-002": {
       "name": "Dragash Municipality",
-      "provider": "unknown",
-      "domain": "dragash.rks-gov.net",
-      "confidence": 15,
+      "provider": "microsoft",
+      "domain": "rks-gov.net",
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "XK-003": {
@@ -712480,13 +712788,13 @@
     },
     "XK-004": {
       "name": "Elez Han Municipality",
-      "provider": "unknown",
-      "domain": "haniielezit.rks-gov.net",
-      "confidence": 15,
+      "provider": "google",
+      "domain": "gmail.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "XK-005": {
@@ -712513,24 +712821,28 @@
     },
     "XK-007": {
       "name": "Gjakova Municipality",
-      "provider": "unknown",
-      "domain": "gjakova.rks-gov.net",
-      "confidence": 15,
+      "provider": "microsoft",
+      "domain": "rks-gov.net",
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "XK-008": {
       "name": "Gjilan Municipality",
-      "provider": "unknown",
-      "domain": "gjilan.rks-gov.net",
-      "confidence": 15,
+      "provider": "microsoft",
+      "domain": "rks-gov.net",
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "XK-009": {
@@ -712612,13 +712924,13 @@
     },
     "XK-016": {
       "name": "Leposavić Municipality",
-      "provider": "unknown",
-      "domain": "leposaviq.rks-gov.net",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "email.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "XK-017": {
@@ -712826,24 +713138,26 @@
     },
     "XK-035": {
       "name": "Vushtrri Municipality",
-      "provider": "unknown",
-      "domain": "vushtrri.rks-gov.net",
-      "confidence": 15,
+      "provider": "microsoft",
+      "domain": "rks-gov.net",
+      "confidence": 95,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "spf_strict",
+        "mx_spf_match",
+        "provider_classified",
+        "provider_via_gateway_spf"
       ]
     },
     "XK-036": {
       "name": "Zubin Potok Municipality",
-      "provider": "unknown",
-      "domain": "zubinpotok.rks-gov.net",
-      "confidence": 15,
+      "provider": "local-isp",
+      "domain": "email.com",
+      "confidence": 90,
       "flags": [
-        "no_mx",
-        "no_spf",
-        "provider_unknown"
+        "multiple_mx",
+        "mx_spf_match",
+        "provider_classified"
       ]
     },
     "XK-037": {
